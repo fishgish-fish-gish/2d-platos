@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 02eb940d18c4b2741a56d1d0d9ff1a2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3760541805367969274
+    second: SE-impact_0
+  - first:
+      213: -3593205167488836779
+    second: SE-impact_1
+  - first:
+      213: 7339207513807291149
+    second: SE-impact_2
+  - first:
+      213: -4799463210342656222
+    second: SE-impact_3
+  - first:
+      213: -7617549269524969560
+    second: SE-impact_4
+  - first:
+      213: -7052019699770478372
+    second: SE-impact_5
+  - first:
+      213: -546105688017164802
+    second: SE-impact_6
+  - first:
+      213: 4446099128919206976
+    second: SE-impact_7
+  - first:
+      213: 2371057597363759580
+    second: SE-impact_8
+  - first:
+      213: 105206240162738804
+    second: SE-impact_9
+  - first:
+      213: -5732271669734166196
+    second: SE-impact_10
+  - first:
+      213: -971337120814823816
+    second: SE-impact_11
+  - first:
+      213: 6691074336628241552
+    second: SE-impact_12
+  - first:
+      213: 2695349328506920088
+    second: SE-impact_13
+  - first:
+      213: -1224523297024059569
+    second: SE-impact_14
+  - first:
+      213: -8611363552464569934
+    second: SE-impact_15
+  - first:
+      213: -7304676428862086517
+    second: SE-impact_16
+  - first:
+      213: 2838514743178614932
+    second: SE-impact_17
+  - first:
+      213: 8695820601040433562
+    second: SE-impact_18
+  - first:
+      213: -8750140131074479684
+    second: SE-impact_19
+  - first:
+      213: 8203841821569688690
+    second: SE-impact_20
+  - first:
+      213: -5545219204599586692
+    second: SE-impact_21
+  - first:
+      213: -2534717593378249424
+    second: SE-impact_22
+  - first:
+      213: -7682786533231169263
+    second: SE-impact_23
+  - first:
+      213: -1770498003441122093
+    second: SE-impact_24
+  - first:
+      213: -7500396486955539526
+    second: SE-impact_25
+  - first:
+      213: -2818539268951210675
+    second: SE-impact_26
+  - first:
+      213: -2507763237013774451
+    second: SE-impact_27
+  - first:
+      213: 6746184167236526573
+    second: SE-impact_28
+  - first:
+      213: 4318535877347127608
+    second: SE-impact_29
+  - first:
+      213: 218873733415125583
+    second: SE-impact_30
+  - first:
+      213: -8270910785531171190
+    second: SE-impact_31
+  - first:
+      213: -7003320968759736209
+    second: SE-impact_32
+  - first:
+      213: 940398055145835709
+    second: SE-impact_33
+  - first:
+      213: 7483442539117059434
+    second: SE-impact_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SE-impact_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 36
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5c6f709d0203430800000000000000
+      internalID: 3760541805367969274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 91
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bdab210fe522ec0800000000000000
+      internalID: -3593205167488836779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_2
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 29
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d038c59595a1ad560800000000000000
+      internalID: 7339207513807291149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_3
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 83
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22758fa83a1e46db0800000000000000
+      internalID: -4799463210342656222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_4
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 73
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a78de28c47094690800000000000000
+      internalID: -7617549269524969560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_5
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 58
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0bf1e3271322e90800000000000000
+      internalID: -7052019699770478372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_6
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 87
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5aae725c7db68f0800000000000000
+      internalID: -546105688017164802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_7
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 81
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c276fe997b3bd30800000000000000
+      internalID: 4446099128919206976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_8
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 77
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9abd88250b7e020800000000000000
+      internalID: 2371057597363759580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_9
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 67
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472fd0d9484c57100800000000000000
+      internalID: 105206240162738804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_10
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 52
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41b5798941e270b0800000000000000
+      internalID: -5732271669734166196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_11
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 67
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8768ea4f80e1582f0800000000000000
+      internalID: -971337120814823816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_12
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 69
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094757888a87bdc50800000000000000
+      internalID: 6691074336628241552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_13
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 73
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c1e370fedc76520800000000000000
+      internalID: 2695349328506920088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_14
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 60
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47d0b59c8e910fe0800000000000000
+      internalID: -1224523297024059569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 59
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b97a97597a4e7880800000000000000
+      internalID: -8611363552464569934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_16
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 54
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82a1826d7390aa90800000000000000
+      internalID: -7304676428862086517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_17
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 60
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498dedcae1e646720800000000000000
+      internalID: 2838514743178614932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 56
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91f983a3c2cda870800000000000000
+      internalID: 8695820601040433562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_19
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 46
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb96a6839e1419680800000000000000
+      internalID: -8750140131074479684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_20
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 57
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274a720cba6e9d170800000000000000
+      internalID: 8203841821569688690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_21
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 62
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70ea24638c6b03b0800000000000000
+      internalID: -5545219204599586692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_22
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 44
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035a1c047cfd2dcd0800000000000000
+      internalID: -2534717593378249424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_23
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 43
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111f9996a52416590800000000000000
+      internalID: -7682786533231169263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_24
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 39
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d48a55427ded67e0800000000000000
+      internalID: -1770498003441122093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_25
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 32
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab36d68422d39e790800000000000000
+      internalID: -7500396486955539526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_26
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d458ca8d77982e8d0800000000000000
+      internalID: -2818539268951210675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_27
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 40
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f92056f92a23dd0800000000000000
+      internalID: -2507763237013774451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_28
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 46
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de16f7dd1c24f9d50800000000000000
+      internalID: 6746184167236526573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_29
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 35
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8313e07ff758eeb30800000000000000
+      internalID: 4318535877347127608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_30
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 37
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f424fda3088990300800000000000000
+      internalID: 218873733415125583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_31
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 28
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ea7733672d73d80800000000000000
+      internalID: -8270910785531171190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_32
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 22
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6808012fa43fce90800000000000000
+      internalID: -7003320968759736209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_33
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc8f687c07fc0d00800000000000000
+      internalID: 940398055145835709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SE-impact_34
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 27
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d9e1127578ad760800000000000000
+      internalID: 7483442539117059434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SE-impact_0: 3760541805367969274
+      SE-impact_1: -3593205167488836779
+      SE-impact_10: -5732271669734166196
+      SE-impact_11: -971337120814823816
+      SE-impact_12: 6691074336628241552
+      SE-impact_13: 2695349328506920088
+      SE-impact_14: -1224523297024059569
+      SE-impact_15: -8611363552464569934
+      SE-impact_16: -7304676428862086517
+      SE-impact_17: 2838514743178614932
+      SE-impact_18: 8695820601040433562
+      SE-impact_19: -8750140131074479684
+      SE-impact_2: 7339207513807291149
+      SE-impact_20: 8203841821569688690
+      SE-impact_21: -5545219204599586692
+      SE-impact_22: -2534717593378249424
+      SE-impact_23: -7682786533231169263
+      SE-impact_24: -1770498003441122093
+      SE-impact_25: -7500396486955539526
+      SE-impact_26: -2818539268951210675
+      SE-impact_27: -2507763237013774451
+      SE-impact_28: 6746184167236526573
+      SE-impact_29: 4318535877347127608
+      SE-impact_3: -4799463210342656222
+      SE-impact_30: 218873733415125583
+      SE-impact_31: -8270910785531171190
+      SE-impact_32: -7003320968759736209
+      SE-impact_33: 940398055145835709
+      SE-impact_34: 7483442539117059434
+      SE-impact_4: -7617549269524969560
+      SE-impact_5: -7052019699770478372
+      SE-impact_6: -546105688017164802
+      SE-impact_7: 4446099128919206976
+      SE-impact_8: 2371057597363759580
+      SE-impact_9: 105206240162738804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

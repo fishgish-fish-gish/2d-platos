@@ -1,0 +1,8 @@
+Aetherstitch Studios Asset Usage License — Moteweave 16 1.0
+
+You may use, modify, and combine the included artwork and code in personal or commercial finished games, applications, videos, and other creative projects. You may distribute those finished projects with the assets incorporated. Attribution is appreciated but optional.
+
+Do not resell, sublicense, or redistribute these files, modified or unchanged, as a standalone asset collection, stock library, template library, or competing resource. Share source files only with collaborators working on your licensed finished project; they may not reuse them independently without their own license. This restriction does not prevent distributing necessary runtime assets inside a finished project.
+
+No exclusive rights, trademarks, or guarantees of copyright registration are granted. AI-assisted creation is disclosed. The files are provided as-is, without a guarantee of fitness for a particular engine. This license does not limit consumer rights that cannot legally be waived. For missing files or reproducible defects, message Kodelka at https://ko-fi.com/aetherstitch_studios .
+

@@ -1,0 +1,1599 @@
+fileFormatVersion: 2
+guid: 98448f1d7e58f164b852bb20b09512d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6915381225417976377
+    second: NE-impact_0
+  - first:
+      213: -6974160414527827525
+    second: NE-impact_1
+  - first:
+      213: -294633347255116979
+    second: NE-impact_2
+  - first:
+      213: 3799496058316229119
+    second: NE-impact_3
+  - first:
+      213: 1165591467978685489
+    second: NE-impact_4
+  - first:
+      213: 2574304824332919072
+    second: NE-impact_5
+  - first:
+      213: 1361391511781237776
+    second: NE-impact_6
+  - first:
+      213: 3101543386427409764
+    second: NE-impact_7
+  - first:
+      213: -8384062197306325124
+    second: NE-impact_8
+  - first:
+      213: 3148828044732406958
+    second: NE-impact_9
+  - first:
+      213: 5080307738685581137
+    second: NE-impact_10
+  - first:
+      213: -1530181304229613359
+    second: NE-impact_11
+  - first:
+      213: 5635107915307031123
+    second: NE-impact_12
+  - first:
+      213: -3152552914483690976
+    second: NE-impact_13
+  - first:
+      213: 5308221801280547765
+    second: NE-impact_14
+  - first:
+      213: 1178333999826130644
+    second: NE-impact_15
+  - first:
+      213: 7106877629381266253
+    second: NE-impact_16
+  - first:
+      213: -7695151115579728264
+    second: NE-impact_17
+  - first:
+      213: -5199919007439055910
+    second: NE-impact_18
+  - first:
+      213: -7784101022131591513
+    second: NE-impact_19
+  - first:
+      213: 4574044282810518323
+    second: NE-impact_20
+  - first:
+      213: 5436752027550086514
+    second: NE-impact_21
+  - first:
+      213: -9062383039500561617
+    second: NE-impact_22
+  - first:
+      213: -5394513679631146926
+    second: NE-impact_23
+  - first:
+      213: 1275637626865261849
+    second: NE-impact_24
+  - first:
+      213: -3584970387719209312
+    second: NE-impact_25
+  - first:
+      213: 246893366075640840
+    second: NE-impact_26
+  - first:
+      213: 5336822968803755067
+    second: NE-impact_27
+  - first:
+      213: 8267072854384222498
+    second: NE-impact_28
+  - first:
+      213: 6229380896338955230
+    second: NE-impact_29
+  - first:
+      213: 7101853003780405352
+    second: NE-impact_30
+  - first:
+      213: 6192752649236308168
+    second: NE-impact_31
+  - first:
+      213: -6322523345918819719
+    second: NE-impact_32
+  - first:
+      213: 6542795977773998712
+    second: NE-impact_33
+  - first:
+      213: -3401621063754763882
+    second: NE-impact_34
+  - first:
+      213: 992538350169239516
+    second: NE-impact_35
+  - first:
+      213: -8694725044850582315
+    second: NE-impact_36
+  - first:
+      213: 132599950417715140
+    second: NE-impact_37
+  - first:
+      213: 1447664331878343568
+    second: NE-impact_38
+  - first:
+      213: 6654233445491073307
+    second: NE-impact_39
+  - first:
+      213: 3446231661414833005
+    second: NE-impact_40
+  - first:
+      213: 8962726450512223838
+    second: NE-impact_41
+  - first:
+      213: -8371745789414684020
+    second: NE-impact_42
+  - first:
+      213: -7216815071758075245
+    second: NE-impact_43
+  - first:
+      213: -4334061703503305631
+    second: NE-impact_44
+  - first:
+      213: 2217902313314743884
+    second: NE-impact_45
+  - first:
+      213: 1465716551916977552
+    second: NE-impact_46
+  - first:
+      213: 789780401281412634
+    second: NE-impact_47
+  - first:
+      213: -5355374921608173381
+    second: NE-impact_48
+  - first:
+      213: 7735029914353355788
+    second: NE-impact_49
+  - first:
+      213: 423382769888341454
+    second: NE-impact_50
+  - first:
+      213: 709449098695109820
+    second: NE-impact_51
+  - first:
+      213: -8778149540530767508
+    second: NE-impact_52
+  - first:
+      213: 4857613671868099713
+    second: NE-impact_53
+  - first:
+      213: 1040761439852369981
+    second: NE-impact_54
+  - first:
+      213: -646126651098307558
+    second: NE-impact_55
+  - first:
+      213: -4840204033605876508
+    second: NE-impact_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NE-impact_0
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93aa173d59e58ff50800000000000000
+      internalID: 6915381225417976377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_1
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 101
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb15a7dbd0ec63f90800000000000000
+      internalID: -6974160414527827525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_2
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 94
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bdfdd188049ebf0800000000000000
+      internalID: -294633347255116979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_3
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 79
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff98f61d8858ab430800000000000000
+      internalID: 3799496058316229119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_4
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 102
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c781ab3430d2010800000000000000
+      internalID: 1165591467978685489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_5
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 92
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02120f53994c9b320800000000000000
+      internalID: 2574304824332919072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 40
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014e3f3fd52a4e210800000000000000
+      internalID: 1361391511781237776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_7
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 86
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465c77bf645ea0b20800000000000000
+      internalID: 3101543386427409764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_8
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7786ca2ad3d5ab80800000000000000
+      internalID: -8384062197306325124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_9
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 91
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac10196c62e2bb20800000000000000
+      internalID: 3148828044732406958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_10
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 27
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157a502c8f0e08640800000000000000
+      internalID: 5080307738685581137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_11
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 81
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d033770634b3cae0800000000000000
+      internalID: -1530181304229613359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_12
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 84
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a1edafacce33e40800000000000000
+      internalID: 5635107915307031123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_13
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 77
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022c394c3d1ef34d0800000000000000
+      internalID: -3152552914483690976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_14
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 78
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbaf46aa979aa940800000000000000
+      internalID: 5308221801280547765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_15
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 76
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6d66e97884a5010800000000000000
+      internalID: 1178333999826130644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_16
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bc071dc83b0a260800000000000000
+      internalID: 7106877629381266253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_17
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 72
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e5beeb4d4553590800000000000000
+      internalID: -7695151115579728264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_18
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 76
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad31bcc863d26d7b0800000000000000
+      internalID: -5199919007439055910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_19
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 79
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a66710cc5159f390800000000000000
+      internalID: -7784101022131591513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_20
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bc3d77a054a7f30800000000000000
+      internalID: 4574044282810518323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 72
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275f106f929337b40800000000000000
+      internalID: 5436752027550086514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_22
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 68
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f235b00e3a2fb3280800000000000000
+      internalID: -9062383039500561617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_23
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250a995c366d225b0800000000000000
+      internalID: -5394513679631146926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_24
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 54
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d1d6bb9a9f3b110800000000000000
+      internalID: 1275637626865261849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_25
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aeb3b52d60af3ec0800000000000000
+      internalID: -3584970387719209312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_26
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cc65655342d6300800000000000000
+      internalID: 246893366075640840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_27
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 60
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3481b4e634301a40800000000000000
+      internalID: 5336822968803755067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_28
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 68
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221a8d1d5fa8ab270800000000000000
+      internalID: 8267072854384222498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_29
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb43e8abe4337650800000000000000
+      internalID: 6229380896338955230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_30
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 56
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8683f510ea9de8260800000000000000
+      internalID: 7101853003780405352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_31
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 50
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0e69f49b311f550800000000000000
+      internalID: 6192752649236308168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_32
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972056ad382e148a0800000000000000
+      internalID: -6322523345918819719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_33
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 51
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872e21dc64eacca50800000000000000
+      internalID: 6542795977773998712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_34
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 57
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69139624aa30bc0d0800000000000000
+      internalID: -3401621063754763882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_35
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 54
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf2acbee5436cd00800000000000000
+      internalID: 992538350169239516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_36
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 57
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc1df963a1265780800000000000000
+      internalID: -8694725044850582315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_37
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 52
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfd1edc3f617d100800000000000000
+      internalID: 132599950417715140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_38
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 56
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093ac9f2a03271410800000000000000
+      internalID: 1447664331878343568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_39
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 54
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11e4032016985c50800000000000000
+      internalID: 6654233445491073307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_40
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 52
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bd558ef6973df20800000000000000
+      internalID: 3446231661414833005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_41
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 57
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e57cd5830026c70800000000000000
+      internalID: 8962726450512223838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_42
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 44
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ac0185f8591db80800000000000000
+      internalID: -8371745789414684020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_43
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 36
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39abc26bde8b8db90800000000000000
+      internalID: -7216815071758075245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_44
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 25
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164af00f7d15ad3c0800000000000000
+      internalID: -4334061703503305631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_45
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 47
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4674ab276297ce10800000000000000
+      internalID: 2217902313314743884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_46
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 37
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09dfb623075475410800000000000000
+      internalID: 1465716551916977552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_47
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 39
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ea1fc271dd5fa00800000000000000
+      internalID: 789780401281412634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_48
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 43
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8628ef1e2eda5b0800000000000000
+      internalID: -5355374921608173381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_49
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 43
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c4d04a9b8585b60800000000000000
+      internalID: 7735029914353355788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_50
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 38
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd2733d26820e500800000000000000
+      internalID: 423382769888341454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_51
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 32
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc61f9423878d900800000000000000
+      internalID: 709449098695109820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_52
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69b763608fbd2680800000000000000
+      internalID: -8778149540530767508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_53
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 40
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c67c7d5e5b96340800000000000000
+      internalID: 4857613671868099713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_54
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38135ee307817e00800000000000000
+      internalID: 1040761439852369981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_55
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 24
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a146f51fb3f7807f0800000000000000
+      internalID: -646126651098307558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NE-impact_56
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 27
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e44280731424dcb0800000000000000
+      internalID: -4840204033605876508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NE-impact_0: 6915381225417976377
+      NE-impact_1: -6974160414527827525
+      NE-impact_10: 5080307738685581137
+      NE-impact_11: -1530181304229613359
+      NE-impact_12: 5635107915307031123
+      NE-impact_13: -3152552914483690976
+      NE-impact_14: 5308221801280547765
+      NE-impact_15: 1178333999826130644
+      NE-impact_16: 7106877629381266253
+      NE-impact_17: -7695151115579728264
+      NE-impact_18: -5199919007439055910
+      NE-impact_19: -7784101022131591513
+      NE-impact_2: -294633347255116979
+      NE-impact_20: 4574044282810518323
+      NE-impact_21: 5436752027550086514
+      NE-impact_22: -9062383039500561617
+      NE-impact_23: -5394513679631146926
+      NE-impact_24: 1275637626865261849
+      NE-impact_25: -3584970387719209312
+      NE-impact_26: 246893366075640840
+      NE-impact_27: 5336822968803755067
+      NE-impact_28: 8267072854384222498
+      NE-impact_29: 6229380896338955230
+      NE-impact_3: 3799496058316229119
+      NE-impact_30: 7101853003780405352
+      NE-impact_31: 6192752649236308168
+      NE-impact_32: -6322523345918819719
+      NE-impact_33: 6542795977773998712
+      NE-impact_34: -3401621063754763882
+      NE-impact_35: 992538350169239516
+      NE-impact_36: -8694725044850582315
+      NE-impact_37: 132599950417715140
+      NE-impact_38: 1447664331878343568
+      NE-impact_39: 6654233445491073307
+      NE-impact_4: 1165591467978685489
+      NE-impact_40: 3446231661414833005
+      NE-impact_41: 8962726450512223838
+      NE-impact_42: -8371745789414684020
+      NE-impact_43: -7216815071758075245
+      NE-impact_44: -4334061703503305631
+      NE-impact_45: 2217902313314743884
+      NE-impact_46: 1465716551916977552
+      NE-impact_47: 789780401281412634
+      NE-impact_48: -5355374921608173381
+      NE-impact_49: 7735029914353355788
+      NE-impact_5: 2574304824332919072
+      NE-impact_50: 423382769888341454
+      NE-impact_51: 709449098695109820
+      NE-impact_52: -8778149540530767508
+      NE-impact_53: 4857613671868099713
+      NE-impact_54: 1040761439852369981
+      NE-impact_55: -646126651098307558
+      NE-impact_56: -4840204033605876508
+      NE-impact_6: 1361391511781237776
+      NE-impact_7: 3101543386427409764
+      NE-impact_8: -8384062197306325124
+      NE-impact_9: 3148828044732406958
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

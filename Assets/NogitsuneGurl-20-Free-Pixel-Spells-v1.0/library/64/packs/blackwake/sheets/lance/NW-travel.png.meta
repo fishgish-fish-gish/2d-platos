@@ -1,0 +1,1573 @@
+fileFormatVersion: 2
+guid: fbd5cb8fe1e3f40469f515a900b3415d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7679619194196539664
+    second: NW-travel_0
+  - first:
+      213: -624695110478128836
+    second: NW-travel_1
+  - first:
+      213: -1508640657532677151
+    second: NW-travel_2
+  - first:
+      213: -5647209457217871790
+    second: NW-travel_3
+  - first:
+      213: -1022364191081591507
+    second: NW-travel_4
+  - first:
+      213: -6359999957546556119
+    second: NW-travel_5
+  - first:
+      213: -7469796423322732045
+    second: NW-travel_6
+  - first:
+      213: -7688820729014387461
+    second: NW-travel_7
+  - first:
+      213: -5698913915308905251
+    second: NW-travel_8
+  - first:
+      213: -5991723782822358166
+    second: NW-travel_9
+  - first:
+      213: 7119390227841625883
+    second: NW-travel_10
+  - first:
+      213: -4308694870858146352
+    second: NW-travel_11
+  - first:
+      213: -3210603682120214686
+    second: NW-travel_12
+  - first:
+      213: -8712077411180849317
+    second: NW-travel_13
+  - first:
+      213: 5210641659147124380
+    second: NW-travel_14
+  - first:
+      213: -3770865715865600124
+    second: NW-travel_15
+  - first:
+      213: 3769083634049467531
+    second: NW-travel_16
+  - first:
+      213: 6269593087103697047
+    second: NW-travel_17
+  - first:
+      213: -592843196007277146
+    second: NW-travel_18
+  - first:
+      213: 419182065017821266
+    second: NW-travel_19
+  - first:
+      213: -156990158164243640
+    second: NW-travel_20
+  - first:
+      213: -5125795852310113623
+    second: NW-travel_21
+  - first:
+      213: -7758686092032960306
+    second: NW-travel_22
+  - first:
+      213: 7835901880502795853
+    second: NW-travel_23
+  - first:
+      213: -2063130857435929081
+    second: NW-travel_24
+  - first:
+      213: -7553151488107389247
+    second: NW-travel_25
+  - first:
+      213: 705246035693020521
+    second: NW-travel_26
+  - first:
+      213: -7517016012753051884
+    second: NW-travel_27
+  - first:
+      213: 3700132582704950937
+    second: NW-travel_28
+  - first:
+      213: 4506661396291308761
+    second: NW-travel_29
+  - first:
+      213: 580370697527154855
+    second: NW-travel_30
+  - first:
+      213: 6924897166548507576
+    second: NW-travel_31
+  - first:
+      213: 4385540507050007197
+    second: NW-travel_32
+  - first:
+      213: 3156924279640046995
+    second: NW-travel_33
+  - first:
+      213: 3972997448678492520
+    second: NW-travel_34
+  - first:
+      213: -3492383140283058546
+    second: NW-travel_35
+  - first:
+      213: 1252833650982689572
+    second: NW-travel_36
+  - first:
+      213: 564645322528785156
+    second: NW-travel_37
+  - first:
+      213: 5104893278537357126
+    second: NW-travel_38
+  - first:
+      213: 764449969225486897
+    second: NW-travel_39
+  - first:
+      213: 1051505299566254384
+    second: NW-travel_40
+  - first:
+      213: -5367505226414687119
+    second: NW-travel_41
+  - first:
+      213: -7210555541651798611
+    second: NW-travel_42
+  - first:
+      213: -2365085667363639609
+    second: NW-travel_43
+  - first:
+      213: 2008476754594275490
+    second: NW-travel_44
+  - first:
+      213: 3553857175145033326
+    second: NW-travel_45
+  - first:
+      213: 8849254868070981973
+    second: NW-travel_46
+  - first:
+      213: -5840522116376323315
+    second: NW-travel_47
+  - first:
+      213: -1849126538945896187
+    second: NW-travel_48
+  - first:
+      213: 2305086623294156678
+    second: NW-travel_49
+  - first:
+      213: 572634705044591427
+    second: NW-travel_50
+  - first:
+      213: -3600211038861330232
+    second: NW-travel_51
+  - first:
+      213: 3745318009372579956
+    second: NW-travel_52
+  - first:
+      213: 5653707173102180262
+    second: NW-travel_53
+  - first:
+      213: -7338847373912001494
+    second: NW-travel_54
+  - first:
+      213: 4081499976380838993
+    second: NW-travel_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NW-travel_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 84
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0193b5008fc739a60800000000000000
+      internalID: 7679619194196539664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 101
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3917075b13a457f0800000000000000
+      internalID: -624695110478128836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_2
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 89
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e39d0aa05b301be0800000000000000
+      internalID: -1508640657532677151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_3
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 83
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2506d4a3be411a1b0800000000000000
+      internalID: -5647209457217871790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_4
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 101
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d80875f25dfc1f0800000000000000
+      internalID: -1022364191081591507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 90
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92520fe3cbdbcb7a0800000000000000
+      internalID: -6359999957546556119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_6
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 82
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f97d5bcab3f55890800000000000000
+      internalID: -7469796423322732045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_7
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 101
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcff69b842db4590800000000000000
+      internalID: -7688820729014387461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_8
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 95
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc6b78fcf369e0b0800000000000000
+      internalID: -5698913915308905251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_9
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 81
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a631d9c07fe19dca0800000000000000
+      internalID: -5991723782822358166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_10
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 100
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f23eb21b72dc260800000000000000
+      internalID: 7119390227841625883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_11
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 94
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ddd3f8e7d07434c0800000000000000
+      internalID: -4308694870858146352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_12
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 101
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267d9ac26f4a173d0800000000000000
+      internalID: -3210603682120214686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 89
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b575cdac0cb781780800000000000000
+      internalID: -8712077411180849317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_14
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 80
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ef0595bfaef4840800000000000000
+      internalID: 5210641659147124380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_15
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 96
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fb12e3c913babc0800000000000000
+      internalID: -3770865715865600124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_16
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 96
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84c14088997e4430800000000000000
+      internalID: 3769083634049467531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_17
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 99
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7908f0be1b1120750800000000000000
+      internalID: 6269593087103697047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_18
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 87
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad9a76114cc5c7f0800000000000000
+      internalID: -592843196007277146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_19
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 101
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2581a910edb31d500800000000000000
+      internalID: 419182065017821266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_20
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 88
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b436d684242ddf0800000000000000
+      internalID: -156990158164243640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_21
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 84
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a292e774d38dd8b0800000000000000
+      internalID: -5125795852310113623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 87
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec89c984b1c935490800000000000000
+      internalID: -7758686092032960306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_23
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 87
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e3f227e37bebc60800000000000000
+      internalID: 7835901880502795853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_24
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 85
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70662658a694e53e0800000000000000
+      internalID: -2063130857435929081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_25
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 93
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce55a86db0dd2790800000000000000
+      internalID: -7553151488107389247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_26
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 85
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9652cbc688989c900800000000000000
+      internalID: 705246035693020521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_27
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 82
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f5ee463c13ea790800000000000000
+      internalID: -7517016012753051884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_28
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 86
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e2af5daf2895330800000000000000
+      internalID: 3700132582704950937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_29
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 82
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcc8e0a9a0ea8e30800000000000000
+      internalID: 4506661396291308761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_30
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 83
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8d6201314ed0800800000000000000
+      internalID: 580370697527154855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_31
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 82
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb9b36884d2a1060800000000000000
+      internalID: 6924897166548507576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_32
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 28
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a5dc60bd19cdc30800000000000000
+      internalID: 4385540507050007197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_33
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 31
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d30cef7e5afcb20800000000000000
+      internalID: 3156924279640046995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_34
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 12
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869c306312ce22730800000000000000
+      internalID: 3972997448678492520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_35
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 28
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e867ddf8900988fc0800000000000000
+      internalID: -3492383140283058546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_36
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 26
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b9a795195f26110800000000000000
+      internalID: 1252833650982689572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_37
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 33
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4030a61ede506d700800000000000000
+      internalID: 564645322528785156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_38
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 21
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6479f73d36938d640800000000000000
+      internalID: 5104893278537357126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_39
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 13
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1325e30623fdb9a00800000000000000
+      internalID: 764449969225486897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_40
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 32
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0395614bf72b79e00800000000000000
+      internalID: 1051505299566254384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_41
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 14
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cff715f6ac285b0800000000000000
+      internalID: -5367505226414687119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_42
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 33
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5ce9220f5feeb90800000000000000
+      internalID: -7210555541651798611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_43
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 27
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce2c65cd178d2fd0800000000000000
+      internalID: -2365085667363639609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_44
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 15
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0a83987fa8fdb10800000000000000
+      internalID: 2008476754594275490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_45
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 33
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e2efa8546d15130800000000000000
+      internalID: 3553857175145033326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_46
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 22
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551644aca6edeca70800000000000000
+      internalID: 8849254868070981973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_47
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 14
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b939e541c42fea0800000000000000
+      internalID: -5840522116376323315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_48
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 15
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501e16db5359656e0800000000000000
+      internalID: -1849126538945896187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_49
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fe3fd22105dff10800000000000000
+      internalID: 2305086623294156678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_50
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 17
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3435e34fa3862f700800000000000000
+      internalID: 572634705044591427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_51
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 14
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8fa38822b790ec0800000000000000
+      internalID: -3600211038861330232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_52
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 17
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478968fc2ea0af330800000000000000
+      internalID: 3745318009372579956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_53
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 25
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a755d428b0067e40800000000000000
+      internalID: 5653707173102180262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_54
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 19
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24ba21423d272a90800000000000000
+      internalID: -7338847373912001494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NW-travel_55
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 19
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154f1f29a9664a830800000000000000
+      internalID: 4081499976380838993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NW-travel_0: 7679619194196539664
+      NW-travel_1: -624695110478128836
+      NW-travel_10: 7119390227841625883
+      NW-travel_11: -4308694870858146352
+      NW-travel_12: -3210603682120214686
+      NW-travel_13: -8712077411180849317
+      NW-travel_14: 5210641659147124380
+      NW-travel_15: -3770865715865600124
+      NW-travel_16: 3769083634049467531
+      NW-travel_17: 6269593087103697047
+      NW-travel_18: -592843196007277146
+      NW-travel_19: 419182065017821266
+      NW-travel_2: -1508640657532677151
+      NW-travel_20: -156990158164243640
+      NW-travel_21: -5125795852310113623
+      NW-travel_22: -7758686092032960306
+      NW-travel_23: 7835901880502795853
+      NW-travel_24: -2063130857435929081
+      NW-travel_25: -7553151488107389247
+      NW-travel_26: 705246035693020521
+      NW-travel_27: -7517016012753051884
+      NW-travel_28: 3700132582704950937
+      NW-travel_29: 4506661396291308761
+      NW-travel_3: -5647209457217871790
+      NW-travel_30: 580370697527154855
+      NW-travel_31: 6924897166548507576
+      NW-travel_32: 4385540507050007197
+      NW-travel_33: 3156924279640046995
+      NW-travel_34: 3972997448678492520
+      NW-travel_35: -3492383140283058546
+      NW-travel_36: 1252833650982689572
+      NW-travel_37: 564645322528785156
+      NW-travel_38: 5104893278537357126
+      NW-travel_39: 764449969225486897
+      NW-travel_4: -1022364191081591507
+      NW-travel_40: 1051505299566254384
+      NW-travel_41: -5367505226414687119
+      NW-travel_42: -7210555541651798611
+      NW-travel_43: -2365085667363639609
+      NW-travel_44: 2008476754594275490
+      NW-travel_45: 3553857175145033326
+      NW-travel_46: 8849254868070981973
+      NW-travel_47: -5840522116376323315
+      NW-travel_48: -1849126538945896187
+      NW-travel_49: 2305086623294156678
+      NW-travel_5: -6359999957546556119
+      NW-travel_50: 572634705044591427
+      NW-travel_51: -3600211038861330232
+      NW-travel_52: 3745318009372579956
+      NW-travel_53: 5653707173102180262
+      NW-travel_54: -7338847373912001494
+      NW-travel_55: 4081499976380838993
+      NW-travel_6: -7469796423322732045
+      NW-travel_7: -7688820729014387461
+      NW-travel_8: -5698913915308905251
+      NW-travel_9: -5991723782822358166
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

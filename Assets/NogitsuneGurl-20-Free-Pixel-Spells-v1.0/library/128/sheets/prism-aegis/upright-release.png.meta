@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 51ebb88418c9fd147857288b108bfb4f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2890890238038284827
+    second: upright-release_0
+  - first:
+      213: 7226972183700538432
+    second: upright-release_1
+  - first:
+      213: 995148661612759661
+    second: upright-release_2
+  - first:
+      213: 8045923615817843353
+    second: upright-release_3
+  - first:
+      213: -8775300671333473816
+    second: upright-release_4
+  - first:
+      213: -3900597507098410128
+    second: upright-release_5
+  - first:
+      213: -6529030255321390344
+    second: upright-release_6
+  - first:
+      213: 2468530882362814377
+    second: upright-release_7
+  - first:
+      213: -7566263336460132323
+    second: upright-release_8
+  - first:
+      213: 5313787142196560921
+    second: upright-release_9
+  - first:
+      213: -5638468068369221393
+    second: upright-release_10
+  - first:
+      213: -4148029823889807812
+    second: upright-release_11
+  - first:
+      213: -4318450104120620367
+    second: upright-release_12
+  - first:
+      213: 8530701366066733465
+    second: upright-release_13
+  - first:
+      213: -5953872541221593822
+    second: upright-release_14
+  - first:
+      213: 7245866257887814310
+    second: upright-release_15
+  - first:
+      213: 6530334066337521966
+    second: upright-release_16
+  - first:
+      213: 759731477562034791
+    second: upright-release_17
+  - first:
+      213: 8029364367703626128
+    second: upright-release_18
+  - first:
+      213: -1979926963522007757
+    second: upright-release_19
+  - first:
+      213: -3391603287794928581
+    second: upright-release_20
+  - first:
+      213: 5168133072235142649
+    second: upright-release_21
+  - first:
+      213: 3822096069029216082
+    second: upright-release_22
+  - first:
+      213: 3652210070951707290
+    second: upright-release_23
+  - first:
+      213: -2531691240766553037
+    second: upright-release_24
+  - first:
+      213: -6642621049048413243
+    second: upright-release_25
+  - first:
+      213: -876699260070662275
+    second: upright-release_26
+  - first:
+      213: -8643751151198083147
+    second: upright-release_27
+  - first:
+      213: 1690117883053251652
+    second: upright-release_28
+  - first:
+      213: -5759297778507620722
+    second: upright-release_29
+  - first:
+      213: 8247462514861371235
+    second: upright-release_30
+  - first:
+      213: 8837687138908843114
+    second: upright-release_31
+  - first:
+      213: 8990563707052203616
+    second: upright-release_32
+  - first:
+      213: -5254158178228571310
+    second: upright-release_33
+  - first:
+      213: -4018157515535279430
+    second: upright-release_34
+  - first:
+      213: -8387877334607823009
+    second: upright-release_35
+  - first:
+      213: 2480641610424707877
+    second: upright-release_36
+  - first:
+      213: -2328487974260970361
+    second: upright-release_37
+  - first:
+      213: -8366650757486774226
+    second: upright-release_38
+  - first:
+      213: 56348959061262211
+    second: upright-release_39
+  - first:
+      213: -6621379527355216206
+    second: upright-release_40
+  - first:
+      213: -3577499805582573781
+    second: upright-release_41
+  - first:
+      213: 4962702626984431569
+    second: upright-release_42
+  - first:
+      213: -3246223999259944247
+    second: upright-release_43
+  - first:
+      213: 3299578574809411243
+    second: upright-release_44
+  - first:
+      213: 3622981005633618605
+    second: upright-release_45
+  - first:
+      213: -6689080136055980421
+    second: upright-release_46
+  - first:
+      213: -4245922864673187314
+    second: upright-release_47
+  - first:
+      213: 191888486369519190
+    second: upright-release_48
+  - first:
+      213: 1702566765404354675
+    second: upright-release_49
+  - first:
+      213: -7026662358207074032
+    second: upright-release_50
+  - first:
+      213: 822177629284874798
+    second: upright-release_51
+  - first:
+      213: 6310510183378055241
+    second: upright-release_52
+  - first:
+      213: 7127267545156463636
+    second: upright-release_53
+  - first:
+      213: -3699481802312747238
+    second: upright-release_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: upright-release_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 30
+        width: 49
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5651525ae71e7d0800000000000000
+      internalID: -2890890238038284827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 100
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044891339ec5b4460800000000000000
+      internalID: 7226972183700538432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_2
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 103
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a422a6f6a7fcd00800000000000000
+      internalID: 995148661612759661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 87
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992cfb246ecd8af60800000000000000
+      internalID: 8045923615817843353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_4
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 102
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1ebef688ed73680800000000000000
+      internalID: -8775300671333473816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 96
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07300a9cb3b4ed9c0800000000000000
+      internalID: -3900597507098410128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_6
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f26ac733993465a0800000000000000
+      internalID: -6529030255321390344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_7
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af215832cbf14220800000000000000
+      internalID: 2468530882362814377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_8
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 87
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d106b31559b3ff690800000000000000
+      internalID: -7566263336460132323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_9
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 90
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9140aae804d5eb940800000000000000
+      internalID: 5313787142196560921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_10
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 26
+        width: 44
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8387b6a2320c1b0800000000000000
+      internalID: -5638468068369221393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 74
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3662553adc3f66c0800000000000000
+      internalID: -4148029823889807812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_12
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 90
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba44aba288c114c0800000000000000
+      internalID: -4318450104120620367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_13
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 93
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991e851e1b3236670800000000000000
+      internalID: 8530701366066733465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_14
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 74
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22dd88ef7789f5da0800000000000000
+      internalID: -5953872541221593822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_15
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 95
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a26467a8fc7e8460800000000000000
+      internalID: 7245866257887814310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_16
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 77
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e212ea0fb3860aa50800000000000000
+      internalID: 6530334066337521966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_17
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 31
+        width: 30
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a84cce0cb1b8a00800000000000000
+      internalID: 759731477562034791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_18
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 30
+        width: 35
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091572dd9580e6f60800000000000000
+      internalID: 8029364367703626128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_19
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 76
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d8d02bae2e584e0800000000000000
+      internalID: -1979926963522007757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_20
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 60
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34bfeb77ca9ee0d0800000000000000
+      internalID: -3391603287794928581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_21
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 79
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd1682b5a5e8b740800000000000000
+      internalID: 5168133072235142649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_22
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 78
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f37ebdf10da0530800000000000000
+      internalID: 3822096069029216082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_23
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 60
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a924e2495b14fa230800000000000000
+      internalID: 3652210070951707290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_24
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3344421ea30addcd0800000000000000
+      internalID: -2531691240766553037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_25
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 81
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cbcfe9995ba0d3a0800000000000000
+      internalID: -6642621049048413243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_26
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 48
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fe3acfaa655d3f0800000000000000
+      internalID: -876699260070662275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_27
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 62
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7e6f1ef1a3b0880800000000000000
+      internalID: -8643751151198083147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_28
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 48
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c9cef8241847710800000000000000
+      internalID: 1690117883053251652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_29
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e5b5c3f2dd210b0800000000000000
+      internalID: -5759297778507620722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_30
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 47
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f69a8d57fd47270800000000000000
+      internalID: 8247462514861371235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_31
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 46
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c23b6f0a5c5aa70800000000000000
+      internalID: 8837687138908843114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_32
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 68
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e9d59be06e4cc70800000000000000
+      internalID: 8990563707052203616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_33
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 67
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253f8f089fa7517b0800000000000000
+      internalID: -5254158178228571310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_34
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 61
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba14fa5703ac38c0800000000000000
+      internalID: -4018157515535279430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_35
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 64
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f762b4106489b80800000000000000
+      internalID: -8387877334607823009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_36
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 66
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bea64d6620d6220800000000000000
+      internalID: 2480641610424707877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_37
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 30
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ce766368c8fafd0800000000000000
+      internalID: -2328487974260970361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_38
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 45
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e287f38e67fa3eb80800000000000000
+      internalID: -8366650757486774226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_39
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 57
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f3f48641138c000800000000000000
+      internalID: 56348959061262211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_40
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 37
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bec2f4c6622c14a0800000000000000
+      internalID: -6621379527355216206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_41
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 48
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fb83891ea2a5ec0800000000000000
+      internalID: -3577499805582573781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_42
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 30
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df0e47eebf0fd440800000000000000
+      internalID: 4962702626984431569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_43
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca53cec87813f2d0800000000000000
+      internalID: -3246223999259944247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_44
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 47
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae210c5b357acd20800000000000000
+      internalID: 3299578574809411243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_45
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 26
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da287cc770a674230800000000000000
+      internalID: 3622981005633618605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_46
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 23
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ef2487e0d9b23a0800000000000000
+      internalID: -6689080136055980421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_47
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 35
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a127386a37315c0800000000000000
+      internalID: -4245922864673187314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_48
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 25
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656ea8acf89b9a200800000000000000
+      internalID: 191888486369519190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_49
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 31
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378ff4ad37bb0a710800000000000000
+      internalID: 1702566765404354675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_50
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 31
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011757660d74c7e90800000000000000
+      internalID: -7026662358207074032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_51
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 25
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a3ccf9236f86b00800000000000000
+      internalID: 822177629284874798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_52
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 30
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940fbb7c39f639750800000000000000
+      internalID: 6310510183378055241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_53
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 22
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ca838021429e260800000000000000
+      internalID: 7127267545156463636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: upright-release_54
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 20
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a177028c6ecc8acc0800000000000000
+      internalID: -3699481802312747238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      upright-release_0: -2890890238038284827
+      upright-release_1: 7226972183700538432
+      upright-release_10: -5638468068369221393
+      upright-release_11: -4148029823889807812
+      upright-release_12: -4318450104120620367
+      upright-release_13: 8530701366066733465
+      upright-release_14: -5953872541221593822
+      upright-release_15: 7245866257887814310
+      upright-release_16: 6530334066337521966
+      upright-release_17: 759731477562034791
+      upright-release_18: 8029364367703626128
+      upright-release_19: -1979926963522007757
+      upright-release_2: 995148661612759661
+      upright-release_20: -3391603287794928581
+      upright-release_21: 5168133072235142649
+      upright-release_22: 3822096069029216082
+      upright-release_23: 3652210070951707290
+      upright-release_24: -2531691240766553037
+      upright-release_25: -6642621049048413243
+      upright-release_26: -876699260070662275
+      upright-release_27: -8643751151198083147
+      upright-release_28: 1690117883053251652
+      upright-release_29: -5759297778507620722
+      upright-release_3: 8045923615817843353
+      upright-release_30: 8247462514861371235
+      upright-release_31: 8837687138908843114
+      upright-release_32: 8990563707052203616
+      upright-release_33: -5254158178228571310
+      upright-release_34: -4018157515535279430
+      upright-release_35: -8387877334607823009
+      upright-release_36: 2480641610424707877
+      upright-release_37: -2328487974260970361
+      upright-release_38: -8366650757486774226
+      upright-release_39: 56348959061262211
+      upright-release_4: -8775300671333473816
+      upright-release_40: -6621379527355216206
+      upright-release_41: -3577499805582573781
+      upright-release_42: 4962702626984431569
+      upright-release_43: -3246223999259944247
+      upright-release_44: 3299578574809411243
+      upright-release_45: 3622981005633618605
+      upright-release_46: -6689080136055980421
+      upright-release_47: -4245922864673187314
+      upright-release_48: 191888486369519190
+      upright-release_49: 1702566765404354675
+      upright-release_5: -3900597507098410128
+      upright-release_50: -7026662358207074032
+      upright-release_51: 822177629284874798
+      upright-release_52: 6310510183378055241
+      upright-release_53: 7127267545156463636
+      upright-release_54: -3699481802312747238
+      upright-release_6: -6529030255321390344
+      upright-release_7: 2468530882362814377
+      upright-release_8: -7566263336460132323
+      upright-release_9: 5313787142196560921
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

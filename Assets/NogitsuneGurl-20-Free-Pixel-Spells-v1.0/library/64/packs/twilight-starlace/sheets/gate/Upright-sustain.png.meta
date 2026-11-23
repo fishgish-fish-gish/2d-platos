@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: c38a00fa011ee184da4d8b3ad39336b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4415408232130572511
+    second: Upright-sustain_0
+  - first:
+      213: 7140826935552175597
+    second: Upright-sustain_1
+  - first:
+      213: 1011748821264160167
+    second: Upright-sustain_2
+  - first:
+      213: 6005759684822076620
+    second: Upright-sustain_3
+  - first:
+      213: 6335856335099299574
+    second: Upright-sustain_4
+  - first:
+      213: 2132992975253713496
+    second: Upright-sustain_5
+  - first:
+      213: 3077202176658504325
+    second: Upright-sustain_6
+  - first:
+      213: -7967005446244591247
+    second: Upright-sustain_7
+  - first:
+      213: 9212094245065783630
+    second: Upright-sustain_8
+  - first:
+      213: 4819344483102571952
+    second: Upright-sustain_9
+  - first:
+      213: -983052660642686579
+    second: Upright-sustain_10
+  - first:
+      213: 5691136515024644345
+    second: Upright-sustain_11
+  - first:
+      213: 8714633077231354935
+    second: Upright-sustain_12
+  - first:
+      213: -7637816737092788021
+    second: Upright-sustain_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Upright-sustain_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 77
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f85815b9159b2c0800000000000000
+      internalID: -4415408232130572511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_1
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 77
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dede020a340591360800000000000000
+      internalID: 7140826935552175597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 78
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5de5541347a0e00800000000000000
+      internalID: 1011748821264160167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_3
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 77
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc8e2c0d9eb85350800000000000000
+      internalID: 6005759684822076620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_4
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 78
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6808994cb7de750800000000000000
+      internalID: 6335856335099299574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_5
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 78
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852b6665fc9e99d10800000000000000
+      internalID: 2132992975253713496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_6
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 77
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58af9c1731b64ba20800000000000000
+      internalID: 3077202176658504325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_7
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 77
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1791df4f1c28f6190800000000000000
+      internalID: -7967005446244591247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 9
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49f09a78eee7df70800000000000000
+      internalID: 9212094245065783630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_9
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 10
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd319df540c1e240800000000000000
+      internalID: 4819344483102571952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_10
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 10
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89d3e640de7b52f0800000000000000
+      internalID: -983052660642686579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_11
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 9
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f86c4ae18afafe40800000000000000
+      internalID: 5691136515024644345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_12
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 10
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7348e349c9890f870800000000000000
+      internalID: 8714633077231354935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Upright-sustain_13
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 9
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc02d0ef426010690800000000000000
+      internalID: -7637816737092788021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Upright-sustain_0: -4415408232130572511
+      Upright-sustain_1: 7140826935552175597
+      Upright-sustain_10: -983052660642686579
+      Upright-sustain_11: 5691136515024644345
+      Upright-sustain_12: 8714633077231354935
+      Upright-sustain_13: -7637816737092788021
+      Upright-sustain_2: 1011748821264160167
+      Upright-sustain_3: 6005759684822076620
+      Upright-sustain_4: 6335856335099299574
+      Upright-sustain_5: 2132992975253713496
+      Upright-sustain_6: 3077202176658504325
+      Upright-sustain_7: -7967005446244591247
+      Upright-sustain_8: 9212094245065783630
+      Upright-sustain_9: 4819344483102571952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

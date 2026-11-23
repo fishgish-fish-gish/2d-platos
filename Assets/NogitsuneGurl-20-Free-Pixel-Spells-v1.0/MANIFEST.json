@@ -1,0 +1,1286 @@
+{
+  "CATALOG.json": {
+    "bytes": 390834,
+    "sha256": "681dc02dabd634503f5633f604802db3d86a0c7d56e3cbc60e5c1067a80de82c"
+  },
+  "README.txt": {
+    "bytes": 3513,
+    "sha256": "b106d3f97cc06986ca6400730931235f8620c27ad6e3349bc44da2cf0d379343"
+  },
+  "library/128/LICENSE.txt": {
+    "bytes": 1157,
+    "sha256": "2255ca83582e609bd675565ee1f09a110b29b644e2dfcb81c93e8de89a0b605a"
+  },
+  "library/128/sheets/glacial-helix/E-charge.png": {
+    "bytes": 13274,
+    "sha256": "07a3e08325da9d7ed7d48beb2e25601a452b2cd7469b7da140bf9ea578b5f808"
+  },
+  "library/128/sheets/glacial-helix/E-impact.png": {
+    "bytes": 13454,
+    "sha256": "a08737917da110bc006e7fcf15c9df8960d634ea0c2b4506e78f7ddb7721cf74"
+  },
+  "library/128/sheets/glacial-helix/E-travel.png": {
+    "bytes": 24550,
+    "sha256": "8f2dc432721e7ea79b637e445f69ef42284a8314a8fbe271a07eb47000a372f5"
+  },
+  "library/128/sheets/glacial-helix/N-charge.png": {
+    "bytes": 13621,
+    "sha256": "a25456a96053d51f13e7c0ce047f0beb344222352448c894aa3e7c0751169371"
+  },
+  "library/128/sheets/glacial-helix/N-impact.png": {
+    "bytes": 13625,
+    "sha256": "e4e9d0ef88ce554aa2ffcb71d74cbd20a2b0059b9111520b3cccd7976e712cb6"
+  },
+  "library/128/sheets/glacial-helix/N-travel.png": {
+    "bytes": 25299,
+    "sha256": "0ade55c2b403b11f3a8cc73ecf782762ce9d9c2160d2c07b2c34ccbc3c1f3f02"
+  },
+  "library/128/sheets/glacial-helix/NE-charge.png": {
+    "bytes": 12992,
+    "sha256": "aac7524aa70c6dc5de918b579a934dfaa702e63f4500e2af5422cb869d1654da"
+  },
+  "library/128/sheets/glacial-helix/NE-impact.png": {
+    "bytes": 13635,
+    "sha256": "ca3e3b5c19cfafc4ed2df94bac538b61aa8cd67da3ac47cb893a841b55ad486a"
+  },
+  "library/128/sheets/glacial-helix/NE-travel.png": {
+    "bytes": 22972,
+    "sha256": "9b782eb2fe9391946b877a8b529d6349cf766b2f86b1576e7f157d79295b9c4c"
+  },
+  "library/128/sheets/glacial-helix/NW-charge.png": {
+    "bytes": 13818,
+    "sha256": "23e4e4ffc482406bce08c5a16c0887107dc12b5481251b3eabaff222a8d7ff63"
+  },
+  "library/128/sheets/glacial-helix/NW-impact.png": {
+    "bytes": 13811,
+    "sha256": "9ada6a8bac8591973495065b38b5622d0dfbf9ea9ff2e2e4a1127ef5a6908e52"
+  },
+  "library/128/sheets/glacial-helix/NW-travel.png": {
+    "bytes": 24543,
+    "sha256": "7329f144ca96c1d2f1c03f040e109befb087f050f0007180c43d3c73d821065f"
+  },
+  "library/128/sheets/glacial-helix/S-charge.png": {
+    "bytes": 13789,
+    "sha256": "cf3908848fb490823117cafbfe41c96294167d70915f1cc5a32f231bf98b200b"
+  },
+  "library/128/sheets/glacial-helix/S-impact.png": {
+    "bytes": 13598,
+    "sha256": "64a1b6aaf8df27c444eeb0da55e71ecd041a22d42b81c17b8c1d170af0c8a039"
+  },
+  "library/128/sheets/glacial-helix/S-travel.png": {
+    "bytes": 25645,
+    "sha256": "21a735942833058308a902ae6248ff72333f937347484299fe9d482a36293ed2"
+  },
+  "library/128/sheets/glacial-helix/SE-charge.png": {
+    "bytes": 13807,
+    "sha256": "b57462520c0342d2c9d1f02713c2e935c838a93784d1259675d047870b88e3c1"
+  },
+  "library/128/sheets/glacial-helix/SE-impact.png": {
+    "bytes": 13631,
+    "sha256": "cd4186a104b1f86f8291a9c8b8ccffe600da8ea8e29189849e0f94ee2c3fa6bf"
+  },
+  "library/128/sheets/glacial-helix/SE-travel.png": {
+    "bytes": 24452,
+    "sha256": "fb9df09f24ba4a0ab6268833a08a4c75d739befb199cd09c5d69da8e80ce19c4"
+  },
+  "library/128/sheets/glacial-helix/SW-charge.png": {
+    "bytes": 12827,
+    "sha256": "4b5966a17f3b83cec3ce9a64caac3272cf059c65ba870c13be3a2588598cf6d6"
+  },
+  "library/128/sheets/glacial-helix/SW-impact.png": {
+    "bytes": 13434,
+    "sha256": "41be5ae0ebe336eb105ff788adabfb5987a474e831b69ba0c5864cb7df5ffb39"
+  },
+  "library/128/sheets/glacial-helix/SW-travel.png": {
+    "bytes": 22854,
+    "sha256": "dd791ad7ab458b9130bed7e3c191b99ffb791ae9ce3b6538643bd5f7b5e38c0c"
+  },
+  "library/128/sheets/glacial-helix/W-charge.png": {
+    "bytes": 13137,
+    "sha256": "091efd4ef566c553bca31f420fdd1e272c39552a87c7543a40d2db6ff1831fbd"
+  },
+  "library/128/sheets/glacial-helix/W-impact.png": {
+    "bytes": 13239,
+    "sha256": "c18b33de22520bccdc3f588393daec5e787e7d986291b94827853e81e528dddf"
+  },
+  "library/128/sheets/glacial-helix/W-travel.png": {
+    "bytes": 23878,
+    "sha256": "11322d1547dd0285d8c60a9e46ef610c51c8c46876e8d6e6692c1d70331f3e32"
+  },
+  "library/128/sheets/gravitic-well/upright-form.png": {
+    "bytes": 11517,
+    "sha256": "0c5debe75372e453e1b08eb7926644fc5bb04acad77156bd1d93c7aae526d045"
+  },
+  "library/128/sheets/gravitic-well/upright-hold.png": {
+    "bytes": 30765,
+    "sha256": "b68f687a2e33fbfbb99a51308180cffef6d90d354e203b502e3b67f6829b431c"
+  },
+  "library/128/sheets/gravitic-well/upright-release.png": {
+    "bytes": 9457,
+    "sha256": "c6bb7b70ad930c6c8ed9f5de49780df8aebebbc84922fe8d5b9ac4dd44a2e84a"
+  },
+  "library/128/sheets/prism-aegis/upright-form.png": {
+    "bytes": 11703,
+    "sha256": "a98f3aa17e490ac623572294eef2131593641c917e19c4b9169bef19ec961994"
+  },
+  "library/128/sheets/prism-aegis/upright-hold.png": {
+    "bytes": 32591,
+    "sha256": "e4576971dc6161daad0fbf2533086d1247b0de4ffa957ea835d79357a224d2e2"
+  },
+  "library/128/sheets/prism-aegis/upright-release.png": {
+    "bytes": 13820,
+    "sha256": "b779ce6c53746ccb2766ff4dce43242b40614527a0597e30c449d9d5eabb6880"
+  },
+  "library/128/sheets/ravenwake/E-charge.png": {
+    "bytes": 12583,
+    "sha256": "5ee27a84462f02473d76a2a049cb90ccdf634d3cce34e61074c3a2affae288fc"
+  },
+  "library/128/sheets/ravenwake/E-impact.png": {
+    "bytes": 14019,
+    "sha256": "ee8d5171ef4089dadde3dedd2d1ec08d1b54ae7e5860b249d66e8e1dab79958b"
+  },
+  "library/128/sheets/ravenwake/E-travel.png": {
+    "bytes": 23231,
+    "sha256": "e5025afb2215dcf4319a5d43e77734ef6696a0f09fa4ddd3b05ff7436e69992d"
+  },
+  "library/128/sheets/ravenwake/N-charge.png": {
+    "bytes": 14011,
+    "sha256": "02ead3beb6abbbb4218c124448c7fb1dacb2b76bd9cf6770250212187feb7371"
+  },
+  "library/128/sheets/ravenwake/N-impact.png": {
+    "bytes": 14693,
+    "sha256": "d995fa2e109f177cfca0ae4ec8933ee8dd2718adf37e722937a3a3e5601dd7f1"
+  },
+  "library/128/sheets/ravenwake/N-travel.png": {
+    "bytes": 26771,
+    "sha256": "a25f3b4a1791f0494040e46c77738906717c1b7b1f7d18f69ff873d14aff027d"
+  },
+  "library/128/sheets/ravenwake/NE-charge.png": {
+    "bytes": 13325,
+    "sha256": "1663d8a01131bdddcd37d132725d58b266160195958515ea35a0f47613c1207d"
+  },
+  "library/128/sheets/ravenwake/NE-impact.png": {
+    "bytes": 14033,
+    "sha256": "43992ed733815491489272d41edcbe4d6aefc1cb243a0b98af76a025f78b35dd"
+  },
+  "library/128/sheets/ravenwake/NE-travel.png": {
+    "bytes": 27300,
+    "sha256": "009892658b5f994582e568a4ab40fe5b079262054d414a4690057e54553faa0c"
+  },
+  "library/128/sheets/ravenwake/NW-charge.png": {
+    "bytes": 14378,
+    "sha256": "929eb405274095842d699d1816bb1f24191908f020bf9e0f23a9237e90de00f7"
+  },
+  "library/128/sheets/ravenwake/NW-impact.png": {
+    "bytes": 14956,
+    "sha256": "e06db774fee738b648f745c0320b710ae17ee5bd86a8f9bc4643f0771f7ec67f"
+  },
+  "library/128/sheets/ravenwake/NW-travel.png": {
+    "bytes": 26949,
+    "sha256": "447d84664ae5a65283d85deb32d1bde12ad4b33518c22fb6e12f33e8a18cf134"
+  },
+  "library/128/sheets/ravenwake/S-charge.png": {
+    "bytes": 13889,
+    "sha256": "1d72fd780e324b6798e8c354eca356afab7cbb9ede22dd9e9566d05a30fd31e1"
+  },
+  "library/128/sheets/ravenwake/S-impact.png": {
+    "bytes": 14602,
+    "sha256": "ec674103de910fff5fc12a04deaf07d4bd120bade2bdd2053252bfd7e68e5e62"
+  },
+  "library/128/sheets/ravenwake/S-travel.png": {
+    "bytes": 26870,
+    "sha256": "e5a48df2e30735672038233022b5a9f61a13ac4fea9e50392fd39f5e6237df66"
+  },
+  "library/128/sheets/ravenwake/SE-charge.png": {
+    "bytes": 14037,
+    "sha256": "d15241bf34aef10450e44c6f5c7806671a7f07dd53e284e54c8cab46591059b1"
+  },
+  "library/128/sheets/ravenwake/SE-impact.png": {
+    "bytes": 14520,
+    "sha256": "8c2b0d378f39c52aa0ac5753558469856acb9a675b57f8dae86c2ad3a84985f8"
+  },
+  "library/128/sheets/ravenwake/SE-travel.png": {
+    "bytes": 26974,
+    "sha256": "078e5fb9360845fc5d25b95e8aae9e355cd2b662d516efd09605207fd5f4e50a"
+  },
+  "library/128/sheets/ravenwake/SW-charge.png": {
+    "bytes": 13336,
+    "sha256": "90d61f70164eeff04188c9ba2d83ad37aca9cfc5554b414016a6969ddf6eb429"
+  },
+  "library/128/sheets/ravenwake/SW-impact.png": {
+    "bytes": 13740,
+    "sha256": "f337d1779616b62fbfe25dc89741c1c9e4ea81c31190c30352ec943a00ddb576"
+  },
+  "library/128/sheets/ravenwake/SW-travel.png": {
+    "bytes": 27097,
+    "sha256": "05e2bd12b1c0065988c13f8d6f565810b452b27c9576b3ee1bd3408ee2ecca29"
+  },
+  "library/128/sheets/ravenwake/W-charge.png": {
+    "bytes": 12586,
+    "sha256": "9a8d57f6af5bf8871218d2d08a1e979aceb80b348f3adf26be4e5af76ec38969"
+  },
+  "library/128/sheets/ravenwake/W-impact.png": {
+    "bytes": 14065,
+    "sha256": "3cdeda3d6606a6226d67f3bb144b3fb73253497473a9c1cb12c11c75bc98147f"
+  },
+  "library/128/sheets/ravenwake/W-travel.png": {
+    "bytes": 23600,
+    "sha256": "8cdbdb816c7acc2f502bb4fbb184cd41d9696e7f205b9e2d51313730f081511c"
+  },
+  "library/128/sheets/runerang/E-charge.png": {
+    "bytes": 13455,
+    "sha256": "8d417f60b7f316585d2b5912c7a5431c4d103728d536ca230902f5987141effd"
+  },
+  "library/128/sheets/runerang/E-impact.png": {
+    "bytes": 13589,
+    "sha256": "8c260b1fec4859b111195b2d4951d030a97660fb91e84b8cdf7682007bd87834"
+  },
+  "library/128/sheets/runerang/E-travel.png": {
+    "bytes": 30244,
+    "sha256": "c86e4f98f5720712ed2f03c3a4d41fdcc262716213fb8e6b4368ceb238f4f2ae"
+  },
+  "library/128/sheets/runerang/N-charge.png": {
+    "bytes": 13105,
+    "sha256": "30f021e9bc4773f7643c1b68bf32a3a187a9dd84e2e5c22623f874ef22dcfcff"
+  },
+  "library/128/sheets/runerang/N-impact.png": {
+    "bytes": 13477,
+    "sha256": "f4be2df699c0c6361574c2ccb92c0575c6455f30c28b34d098e2257f1eeb9b15"
+  },
+  "library/128/sheets/runerang/N-travel.png": {
+    "bytes": 28779,
+    "sha256": "82ef0f355f8cef5ee1f1e1f818fa70c4bdf8be6e953d10a729f31b4b0b03f1c6"
+  },
+  "library/128/sheets/runerang/NE-charge.png": {
+    "bytes": 14068,
+    "sha256": "a7debfb4cd27eb7dd7af316e24dea828f91773bbb73c7d84bbd5f1de17b820d4"
+  },
+  "library/128/sheets/runerang/NE-impact.png": {
+    "bytes": 13658,
+    "sha256": "2e83f2bf070aaef03b70292765a6818603e6479b4339c3854ee783d4690a57ac"
+  },
+  "library/128/sheets/runerang/NE-travel.png": {
+    "bytes": 30422,
+    "sha256": "d077aa7bebf373c92c8ba7df702be14206b6e6de39f21957ffce344d074ae65a"
+  },
+  "library/128/sheets/runerang/NW-charge.png": {
+    "bytes": 14239,
+    "sha256": "b3c821fe77303f45078c56947b8087b4912f76d97cf581586737a5453d7ccf9d"
+  },
+  "library/128/sheets/runerang/NW-impact.png": {
+    "bytes": 13913,
+    "sha256": "dd566bfe23112621495f778cd509d6b250fab0975b46c6458852edf06b317330"
+  },
+  "library/128/sheets/runerang/NW-travel.png": {
+    "bytes": 31136,
+    "sha256": "b2a3e2f6b7a4e0ee76a1e81bb9fbe7e9e812bc4f7bc7d9146a524a592323ccd3"
+  },
+  "library/128/sheets/runerang/S-charge.png": {
+    "bytes": 13395,
+    "sha256": "2bde8064fe748b81f60ee51adc72db0d48282d202f3b3cbb82ddc82bbb138e6b"
+  },
+  "library/128/sheets/runerang/S-impact.png": {
+    "bytes": 13905,
+    "sha256": "b2aa4cca00171be1cf341775fd5974fba8c1be23768ee7f8acb21a90aa2c1427"
+  },
+  "library/128/sheets/runerang/S-travel.png": {
+    "bytes": 28977,
+    "sha256": "c8534d29d5006a3cbc4d132cfbf84b2093394c5b3fdb26951a00f7b322a1498c"
+  },
+  "library/128/sheets/runerang/SE-charge.png": {
+    "bytes": 14150,
+    "sha256": "8f947dc6f21cf1ef1cf88541e804307b0b5deabf7c835545bbfac9aa01291090"
+  },
+  "library/128/sheets/runerang/SE-impact.png": {
+    "bytes": 14101,
+    "sha256": "ae20ee7204106e22549a748c483b0d853d5f5c60c85a5b6a5ac65599b8aab307"
+  },
+  "library/128/sheets/runerang/SE-travel.png": {
+    "bytes": 31239,
+    "sha256": "9442dba51876e6d12457844333bf67d670b2a8df858574f0494c9c73552b5068"
+  },
+  "library/128/sheets/runerang/SW-charge.png": {
+    "bytes": 13665,
+    "sha256": "9d24342b2629aedeeb2cbfebd8ea9e9e29d46efb12e57fc78ca20586cc723560"
+  },
+  "library/128/sheets/runerang/SW-impact.png": {
+    "bytes": 13648,
+    "sha256": "1fe85590894c506b33b261a14f630f8ae31e6564228b953d5253c5740c43a3f5"
+  },
+  "library/128/sheets/runerang/SW-travel.png": {
+    "bytes": 30852,
+    "sha256": "862f9d40a1eefffa475bc50f274f08c2e3d50ef686770632b2888d5d44972517"
+  },
+  "library/128/sheets/runerang/W-charge.png": {
+    "bytes": 13715,
+    "sha256": "91129ac151bacd27f48ea87796beff187a1d475f0c34230c4aec0dc94372b5fc"
+  },
+  "library/128/sheets/runerang/W-impact.png": {
+    "bytes": 13757,
+    "sha256": "2787dc5456642cfce25d9a37308825ae2cb7fcde1f7cde078bbf3cddc1e3ce70"
+  },
+  "library/128/sheets/runerang/W-travel.png": {
+    "bytes": 30296,
+    "sha256": "47a32e42bb41b23b359a4c73118847b3d1243cadf2b8437e2be3fbe34390e313"
+  },
+  "library/128/sheets/tidefang/E-charge.png": {
+    "bytes": 14699,
+    "sha256": "ee1d82e9db4ba49b9c610a605b2f77de01f5a7130b9c387fbb0449ff68cc4dc9"
+  },
+  "library/128/sheets/tidefang/E-impact.png": {
+    "bytes": 17311,
+    "sha256": "716b719cdcf5f3df4a1aef73f039b5b16f5120d7dbfe36cf643e45c64f146c9a"
+  },
+  "library/128/sheets/tidefang/E-travel.png": {
+    "bytes": 38103,
+    "sha256": "69cd816f7179a0ec15ac6601754a145af9850a6b7ae2ed2e45757f42e87a0db3"
+  },
+  "library/128/sheets/tidefang/N-charge.png": {
+    "bytes": 15423,
+    "sha256": "98198abdcfaabe41c9e570d0b193fe45ecdb6a6911d0a12717d8739e566d5fba"
+  },
+  "library/128/sheets/tidefang/N-impact.png": {
+    "bytes": 17109,
+    "sha256": "447164719abdd4b53f51d564257411115705ada4cc8068eaad882fe87086923e"
+  },
+  "library/128/sheets/tidefang/N-travel.png": {
+    "bytes": 41238,
+    "sha256": "54f6cb202095c05a869ff80c3a9d18ac5796c9ff378af096afb06fc3523a6899"
+  },
+  "library/128/sheets/tidefang/NE-charge.png": {
+    "bytes": 14874,
+    "sha256": "17e49d413757868b780bb8b7fdfb71d7a2a553efbbfd3addeb5878ce8160e13e"
+  },
+  "library/128/sheets/tidefang/NE-impact.png": {
+    "bytes": 17446,
+    "sha256": "41842b55e83472b574465d9ad50a57f0b2d97c4e552e0fa7a0adb5cc6df25162"
+  },
+  "library/128/sheets/tidefang/NE-travel.png": {
+    "bytes": 39894,
+    "sha256": "6b297220eeeb2e83ca8995d900cf249e4dce92e7a57c47e8244b7d41e5f1f45a"
+  },
+  "library/128/sheets/tidefang/NW-charge.png": {
+    "bytes": 15402,
+    "sha256": "e95daa53ffc0b99f09ac00bd125ee90178d48930c935df9bccbc1529b4883564"
+  },
+  "library/128/sheets/tidefang/NW-impact.png": {
+    "bytes": 17062,
+    "sha256": "ce94aa5746c3c7f683bfe35a7e3015abab56c0660d6145bc862acc6c1be8b116"
+  },
+  "library/128/sheets/tidefang/NW-travel.png": {
+    "bytes": 41984,
+    "sha256": "fdcc92475208a5be53e0e558c5c0b29e88cd85aff27e1d3f12224032a96e3d14"
+  },
+  "library/128/sheets/tidefang/S-charge.png": {
+    "bytes": 15279,
+    "sha256": "fb9c8b09f8b8d597b7b43f77c487df770d219a4721d48474e236da518aad40fd"
+  },
+  "library/128/sheets/tidefang/S-impact.png": {
+    "bytes": 16849,
+    "sha256": "a351764f59ad1945b38679d0399fa176c52853b23272c4930557cd2be92e44c1"
+  },
+  "library/128/sheets/tidefang/S-travel.png": {
+    "bytes": 41440,
+    "sha256": "cc232735fd9c8251bcddfdde64fd2b04d7a95f74cc8bcde3724e60438da7e7a6"
+  },
+  "library/128/sheets/tidefang/SE-charge.png": {
+    "bytes": 15581,
+    "sha256": "494f4103d50ac33102be12ef1a73c3c7265496387027777b17a49ddb69984da0"
+  },
+  "library/128/sheets/tidefang/SE-impact.png": {
+    "bytes": 16812,
+    "sha256": "901e6d109a2c9347fa2e9c54cd8e26cdd0b9a80796d19a47bc2c698bca35129c"
+  },
+  "library/128/sheets/tidefang/SE-travel.png": {
+    "bytes": 41711,
+    "sha256": "d9cdb7b8b77403763e35693352e7c6c4d947b0bc81212b679d2a63f3d1aff1f8"
+  },
+  "library/128/sheets/tidefang/SW-charge.png": {
+    "bytes": 14814,
+    "sha256": "47eeb6e29f7618f5a3f91d7fd3e95919c2aef478994f806425871e873d83c2e2"
+  },
+  "library/128/sheets/tidefang/SW-impact.png": {
+    "bytes": 17058,
+    "sha256": "a05ef9b53331e2555077268a3f8937f8bc57838f77e3c73bb4fd27d77d048295"
+  },
+  "library/128/sheets/tidefang/SW-travel.png": {
+    "bytes": 39422,
+    "sha256": "287cff6232ee9f46c4aab3f2b32782be5b7506623945c82fc689061bee0e55dd"
+  },
+  "library/128/sheets/tidefang/W-charge.png": {
+    "bytes": 14634,
+    "sha256": "db24d9fa380af540cc9c9ba0ec3477423d8a85c68ec20ed085491ab354411526"
+  },
+  "library/128/sheets/tidefang/W-impact.png": {
+    "bytes": 17166,
+    "sha256": "c6504e42025aadeedf371955fcb11e0bc45b10941718c3c9aac4ec8cbd81ad54"
+  },
+  "library/128/sheets/tidefang/W-travel.png": {
+    "bytes": 38860,
+    "sha256": "fbb5d4a15c2a1bb09d93f44d723d0daeaee6fae51ff3973469b7c7689fac013f"
+  },
+  "library/16/LICENSE.txt": {
+    "bytes": 1148,
+    "sha256": "64857a32f5464a6f7f8fb0779f4de890031f64320e18d35cf0b31fadc6bb284a"
+  },
+  "library/16/sheets/mooncall/upright-dismiss.png": {
+    "bytes": 317,
+    "sha256": "92a59e2f0e04b6d55cbda9ac2bb514fec4a7ff84d83feee6bf72490b73146a7f"
+  },
+  "library/16/sheets/mooncall/upright-form.png": {
+    "bytes": 302,
+    "sha256": "a929ef4592842bce9e82f9ae2a70e5fdef71022849acbeea98696709d8a4f0db"
+  },
+  "library/16/sheets/mooncall/upright-hold.png": {
+    "bytes": 417,
+    "sha256": "f80609d5273fbdb330f2096e741519f34ccc78d3587ff1d687ed0b1b7d66ff83"
+  },
+  "library/16/sheets/mooncall/upright-summon.png": {
+    "bytes": 543,
+    "sha256": "ebd536c6377a35950a23254430ad7ec93759c37946b565717ea477f0c2177636"
+  },
+  "library/16/sheets/rime-nova/upright-burst.png": {
+    "bytes": 538,
+    "sha256": "c02332f81f4fcc5907626629e6db6c91781e99a3bbb3cc517f30c28ba944495a"
+  },
+  "library/16/sheets/rime-nova/upright-gather.png": {
+    "bytes": 280,
+    "sha256": "95788d864dbdc3de98f458558317710caf3218326130baa9e4705c4be24ecbfe"
+  },
+  "library/16/sheets/rime-nova/upright-settle.png": {
+    "bytes": 195,
+    "sha256": "49fab2a29c095bf45c7364c8845183ce13d058bcaec3ca518c351e3ab3eca3d2"
+  },
+  "library/16/sheets/sunspike/E-charge.png": {
+    "bytes": 434,
+    "sha256": "d5d136a964a05d021cd6bfa4439db674189b832b8b1446c6ff1dd052a106940a"
+  },
+  "library/16/sheets/sunspike/E-impact.png": {
+    "bytes": 397,
+    "sha256": "a00666e9091940ec4f5078f5a4fd7f909578742587ac51fc824f1896d424050a"
+  },
+  "library/16/sheets/sunspike/E-travel.png": {
+    "bytes": 628,
+    "sha256": "53e662349062401b647092af2b0fa79568ce9cd86d6012998d79d92fcb327bcf"
+  },
+  "library/16/sheets/sunspike/N-charge.png": {
+    "bytes": 475,
+    "sha256": "1509b88e756e0bc72b1222cffd620048971ab62ac95b4544b11a30438a9dffff"
+  },
+  "library/16/sheets/sunspike/N-impact.png": {
+    "bytes": 395,
+    "sha256": "53b5ad38e26ca60d758be7f8d0c20a1d49ccf129fa3b26903de078b3fdb98448"
+  },
+  "library/16/sheets/sunspike/N-travel.png": {
+    "bytes": 641,
+    "sha256": "e85dfcce3e4fd763112a8b06d536359e27196d6d21ca51a75f5e1e295eda150e"
+  },
+  "library/16/sheets/sunspike/NE-charge.png": {
+    "bytes": 452,
+    "sha256": "30e188e70cc320f59aa57a11d00dc947d696137df0ce2dcc87920a48bfdf674c"
+  },
+  "library/16/sheets/sunspike/NE-impact.png": {
+    "bytes": 410,
+    "sha256": "2005a0c7c2b8973837755a94cd3016028141997d59512528e4956c4dfdb35a62"
+  },
+  "library/16/sheets/sunspike/NE-travel.png": {
+    "bytes": 664,
+    "sha256": "8d9543b6c73b349b5314bf9fb3767779a130bd68599cb660c240e5b6dd419da4"
+  },
+  "library/16/sheets/sunspike/NW-charge.png": {
+    "bytes": 465,
+    "sha256": "19c53c2c3fdb6506e86ba21c43b53774ee2d272c13261e39bd37e3dd3e687c0a"
+  },
+  "library/16/sheets/sunspike/NW-impact.png": {
+    "bytes": 413,
+    "sha256": "0609f4a8aa1190069ac7a87534dc07e2ef0938e794cac0a6f92e2dd7614fce21"
+  },
+  "library/16/sheets/sunspike/NW-travel.png": {
+    "bytes": 636,
+    "sha256": "abdf3f0672383cf6bfced93f2c2214d701b1c02a8eb7242308c8089ea607503f"
+  },
+  "library/16/sheets/sunspike/S-charge.png": {
+    "bytes": 459,
+    "sha256": "31865248c3067751c397032585d50d25922d8fcf1784f79cd7b738312ff94973"
+  },
+  "library/16/sheets/sunspike/S-impact.png": {
+    "bytes": 400,
+    "sha256": "33231a5d292d4da513d33fd77b4deb91e366a1360cf477963dd4d63470c11a8a"
+  },
+  "library/16/sheets/sunspike/S-travel.png": {
+    "bytes": 631,
+    "sha256": "5462751203d72b92a309152aea24048cf59ee176e1a255f359b0a4a1cb703133"
+  },
+  "library/16/sheets/sunspike/SE-charge.png": {
+    "bytes": 422,
+    "sha256": "9c1cea817ca91cacd7a829cee05e2558a1b31064654aefba52404899882d1fa8"
+  },
+  "library/16/sheets/sunspike/SE-impact.png": {
+    "bytes": 405,
+    "sha256": "f3763e2e4c4e9a028005ac0005deaee0228af56e75b266aa5a2123c42562c13d"
+  },
+  "library/16/sheets/sunspike/SE-travel.png": {
+    "bytes": 573,
+    "sha256": "83ce5690df752a4629cd1d80e9766fff3c8b36d8fceaad17a858de08b91e4587"
+  },
+  "library/16/sheets/sunspike/SW-charge.png": {
+    "bytes": 423,
+    "sha256": "3fa0b4ebde8be47b859534fba1cea4369d06a9c7fd18ff2d46aae79fac0883d0"
+  },
+  "library/16/sheets/sunspike/SW-impact.png": {
+    "bytes": 429,
+    "sha256": "ba1c58818c1c48c6b50ab60fcb834e72a711eb6cfa1c7efcd7dfeb113c85a7f6"
+  },
+  "library/16/sheets/sunspike/SW-travel.png": {
+    "bytes": 590,
+    "sha256": "5987d5efe16e0f4300c3f7c74902f5c87a37ff124363abdba656f6681bd907e0"
+  },
+  "library/16/sheets/sunspike/W-charge.png": {
+    "bytes": 449,
+    "sha256": "5a52e7d72f0dbb033935a4e06b00f33554b9f9d7bd2a54488fcb0fa9086446e5"
+  },
+  "library/16/sheets/sunspike/W-impact.png": {
+    "bytes": 393,
+    "sha256": "682fee976a12357132981021c4e14d8f5fff543e9c72e9d18f15bfd7c4cfc19b"
+  },
+  "library/16/sheets/sunspike/W-travel.png": {
+    "bytes": 715,
+    "sha256": "7c699c439a8895e240e5753370116c76163cefc090361d1f45da1b7067a791f6"
+  },
+  "library/32/packs/prismwake/LICENSE.txt": {
+    "bytes": 1145,
+    "sha256": "699b83fdd0aea5fa2d4686f83d689d8579f77df45e7ad888912fc226a38f54b0"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/E-charge.png": {
+    "bytes": 2106,
+    "sha256": "62fb5c6dbc212427970be86983c3e1f2236b811eec8ea66415667486f423a9c5"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/E-impact.png": {
+    "bytes": 1306,
+    "sha256": "1c57096a5e2f0714395f39b53937668eb74e7e385f491ff1b277c99dad7a04fc"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/E-travel.png": {
+    "bytes": 4529,
+    "sha256": "923da63bfae981635e50ce5214c833a9bd5528384b16860209ccc76c783ce8d3"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/N-charge.png": {
+    "bytes": 2141,
+    "sha256": "d0b8a68c05b4fedab21da4511f6ef31b2430c399711825862bdbeccc9de16c52"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/N-impact.png": {
+    "bytes": 1346,
+    "sha256": "95cebc65bd1e5359c7ab280dc82cc46da08555ec7d4a6deca37540649d6585e6"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/N-travel.png": {
+    "bytes": 5427,
+    "sha256": "07df1028050d788d647a44e4241a66f86b93be06aec22b979a0d8735ca3d96f9"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/NE-charge.png": {
+    "bytes": 2098,
+    "sha256": "e0e1a566f09d9e087fca34ce22069f59b38eeeadc1ae5787a8c7ededfebb5f0c"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/NE-impact.png": {
+    "bytes": 1669,
+    "sha256": "16c0dc557d6beaea8032f14135c60b8afa23b304e02ea58c3ba936a268dd4281"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/NE-travel.png": {
+    "bytes": 5491,
+    "sha256": "ad32e2554ee33e4777f84fb41ed6bd199596a72c31d6acd4ac32099c6c8da91c"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/NW-charge.png": {
+    "bytes": 2097,
+    "sha256": "2433ebdbbfbbaa0e91568e48d4ae57e97c7a7197a62fa600f6d1d5eac3f38047"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/NW-impact.png": {
+    "bytes": 1570,
+    "sha256": "f3c9735156a8a9debef5b1f3965298f805a25381d5983d3903357f94bd7e0c4d"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/NW-travel.png": {
+    "bytes": 5483,
+    "sha256": "0a0071987866e1574aeb9c6cb8ea0b2e88ac1cf6e0ca7b40103bc904b43d803c"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/S-charge.png": {
+    "bytes": 2100,
+    "sha256": "46b917532b3c231e169b7dbfa14447ff8f4231a009debad375ef6418bd5ee1d4"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/S-impact.png": {
+    "bytes": 1344,
+    "sha256": "c1308e69bb5d727319d2ef7a7f0c3bf9cb90087643418f463020028956c5d296"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/S-travel.png": {
+    "bytes": 5246,
+    "sha256": "5ee1f8cf96e261a127490b1a4938b1a39ab6393d59ef6adb6c8f82bca7f1c433"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/SE-charge.png": {
+    "bytes": 2066,
+    "sha256": "78df4e60a682201f09773a04f25434879254d85e63f60911baf9767ca44d46bc"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/SE-impact.png": {
+    "bytes": 1659,
+    "sha256": "54f2e56a889386f682149806a716ccca593527f2c8b16351abf3c3ee3831801f"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/SE-travel.png": {
+    "bytes": 5425,
+    "sha256": "67cb23e735a25b2bc40e0f812f9fff3f8039b3d4e4afc3567e2a4e0ebc6a131d"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/SW-charge.png": {
+    "bytes": 2049,
+    "sha256": "e68e8fc194cbd57a828353de9387ea8e93584645d0a48d338985af6fae64aae0"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/SW-impact.png": {
+    "bytes": 1653,
+    "sha256": "3a1c4a95a844b42574f1d6356e7ff8c4768f6b1e1a39fef2cd012b63e39be56b"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/SW-travel.png": {
+    "bytes": 5444,
+    "sha256": "62150e6a4d409ef02e37be99e8401e3ba948235ed2a7e758870d8d76ddf92df1"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/W-charge.png": {
+    "bytes": 1933,
+    "sha256": "1433c342a4bf75ce2be4f59b8ccf6d14aa1609d19a45117f637c86a04cc9416b"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/W-impact.png": {
+    "bytes": 1283,
+    "sha256": "719aae0948d15b0020ef75b842d5926358382c9a9eb534d138d9ff9b5139082c"
+  },
+  "library/32/packs/prismwake/sheets/orbit-cutter/W-travel.png": {
+    "bytes": 4979,
+    "sha256": "156ef93dcd4c5a6ac77e9567c3668c76f9260b9dba670b522d6e6f8573960c08"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/E-charge.png": {
+    "bytes": 873,
+    "sha256": "8c19a2bf7d5c552fddad1fc3a446bedd00e33f0ce989c2635f7893d6d5e3e99d"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/E-impact.png": {
+    "bytes": 812,
+    "sha256": "f52201a5f070b6a9442ba13f8ae12310ade77ace5ab10af160352f9e3dfa2d0b"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/E-travel.png": {
+    "bytes": 2180,
+    "sha256": "370e892800380f741bb4c7f22a1d2fb7befd72cb15938c8e2503ee13ee89f0d6"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/N-charge.png": {
+    "bytes": 849,
+    "sha256": "6b13b8549156983fd379e5d63625d32d0f98ad198fffe2d34ed3fb00e9e1d84d"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/N-impact.png": {
+    "bytes": 819,
+    "sha256": "92b946691177dab5fa22a449ae2e23a045c707513037ac2650ea230d4cee4598"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/N-travel.png": {
+    "bytes": 2661,
+    "sha256": "4b79cf5a9b5967fe380889b82f7525938a6915ed313a1cf6ec53262479675d58"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/NE-charge.png": {
+    "bytes": 864,
+    "sha256": "13c579de79ec84501a5cc19376f04adc9485314c2f8e97009574f59427d3c712"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/NE-impact.png": {
+    "bytes": 830,
+    "sha256": "c7e7cd11007f035b5e6fa20170d08c1563f5852018fd8859b3efed04bc7ba5e5"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/NE-travel.png": {
+    "bytes": 2530,
+    "sha256": "212ff435f156b85dbad2a110c652368fc485264f645c9f7989813f11bcb39e35"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/NW-charge.png": {
+    "bytes": 822,
+    "sha256": "487c8fd03f2e58615ad3fdbae5eb43d682dd24abb45635d97bbed4128b7a77b1"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/NW-impact.png": {
+    "bytes": 790,
+    "sha256": "654005d697c006c9532ded1985368f2c52a27bb2759d633d79b3d55474053bfb"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/NW-travel.png": {
+    "bytes": 2481,
+    "sha256": "f62abd92fc717188ee342656156cc1dbf2c0f52e5d7b066f51be57c94abf758b"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/S-charge.png": {
+    "bytes": 864,
+    "sha256": "f416f93d3059122bf5bfcd57aab53b565a3fe74f27b201ca1f8edaca298df5c3"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/S-impact.png": {
+    "bytes": 841,
+    "sha256": "4e8a89c1e803c62e6cd3e2d6616135087652c46bd776a0157746abcf43c2612d"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/S-travel.png": {
+    "bytes": 2738,
+    "sha256": "7c90bb06e577409de6ce933e605c43a114a86b249dbff6a402d1cd34e1a92d43"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/SE-charge.png": {
+    "bytes": 875,
+    "sha256": "6594c7b18b3e037c77d8ffb7ef3a1ae6f04ce2e5051d092a6dcdbef6c4912f12"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/SE-impact.png": {
+    "bytes": 827,
+    "sha256": "faf90ca03a9040c51fd530127f691805d7771d3733612d969d886f7cbc246a41"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/SE-travel.png": {
+    "bytes": 2298,
+    "sha256": "d102eac7a95b538b9410c6f7ef02fba03b4daa0226319ae049a91a6db835c48f"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/SW-charge.png": {
+    "bytes": 931,
+    "sha256": "860523d07298f7bc12db3fdd475b333b06ff658a0fb13616cf56c2029d32a47e"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/SW-impact.png": {
+    "bytes": 836,
+    "sha256": "b5aa1163f4c1316c935533f611ee77a4667a722d5522bb6bb3ba2c7602fc01e9"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/SW-travel.png": {
+    "bytes": 2533,
+    "sha256": "3fa3bdcbd4e6d0e31f5e2e9a2aaf9451fb98545b3d08f22519838686e6828ed7"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/W-charge.png": {
+    "bytes": 839,
+    "sha256": "caa89044e01d0d4e6236908dee672302331a18c1f973f60c68ed69cf2c7ee9de"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/W-impact.png": {
+    "bytes": 783,
+    "sha256": "ad3b62d2c651afb35d0a02ba7fae77a1f57064f8dd2c675404bce022774aa288"
+  },
+  "library/32/packs/prismwake/sheets/prism-needle/W-travel.png": {
+    "bytes": 2234,
+    "sha256": "3e19f93e16ca9b0022a5f81ef9a653f3b964b4a8a505ff585dad65a3a8153a47"
+  },
+  "library/32/packs/prismwake/sheets/runespark/upright-burst.png": {
+    "bytes": 2501,
+    "sha256": "2a415515a1bf43f005495e57b8b1d9f07712febee4b14e74c2baa6677ca619fd"
+  },
+  "library/32/packs/prismwake/sheets/runespark/upright-gather.png": {
+    "bytes": 601,
+    "sha256": "aac2f88e6e8b0856e102585ce45c4360c1d27d758a7fa899d9d9eaaa4809959f"
+  },
+  "library/32/packs/prismwake/sheets/runespark/upright-settle.png": {
+    "bytes": 435,
+    "sha256": "3e667bbb2c9e65340f52e5e6f1c2900191dea95d124d481bcdbe0479c44fea69"
+  },
+  "library/64/packs/blackwake/LICENSE.txt": {
+    "bytes": 1145,
+    "sha256": "d685471dc8c84ff309d0cefe1d854655c21bf4184883999e562b06d66737a67f"
+  },
+  "library/64/packs/blackwake/sheets/crescent/E-charge.png": {
+    "bytes": 7806,
+    "sha256": "64ae8556b34675c79af7f79c5c881608d3415cf7aee3708d1bce9dc9060833c8"
+  },
+  "library/64/packs/blackwake/sheets/crescent/E-impact.png": {
+    "bytes": 5322,
+    "sha256": "2150dd16c759af91f870e21ebf4ad57aec009b98e34ccbc802c42ba71ada8adb"
+  },
+  "library/64/packs/blackwake/sheets/crescent/E-travel.png": {
+    "bytes": 21782,
+    "sha256": "9bb62bbaafe08348f933d091a4a135518069d784254aa419914360212827bbc7"
+  },
+  "library/64/packs/blackwake/sheets/crescent/N-charge.png": {
+    "bytes": 7308,
+    "sha256": "3b36a185f3e5d570ae7ea4415d57d21476698a150939beaef08127e13721f5e1"
+  },
+  "library/64/packs/blackwake/sheets/crescent/N-impact.png": {
+    "bytes": 5495,
+    "sha256": "4ff2fa587d5aadbd0a6b3550f8838816ce51983e4c68b3a949fadfab386c5b04"
+  },
+  "library/64/packs/blackwake/sheets/crescent/N-travel.png": {
+    "bytes": 22580,
+    "sha256": "eff4b2391565b5a073dc281af75be24a83f1c9d0ec63be37bf6c37a643fcb568"
+  },
+  "library/64/packs/blackwake/sheets/crescent/NE-charge.png": {
+    "bytes": 7422,
+    "sha256": "3b78b0337d3c7d239f1aab4e15964ccf6586e0ae8492b174b0c3c9e23a0eb2ad"
+  },
+  "library/64/packs/blackwake/sheets/crescent/NE-impact.png": {
+    "bytes": 5326,
+    "sha256": "bb2bfc0bbf54d3f8e76a21a6bf34cf45399050ece182a0e41a23c5918af90e44"
+  },
+  "library/64/packs/blackwake/sheets/crescent/NE-travel.png": {
+    "bytes": 22200,
+    "sha256": "87936d56b3461643fd246e9932d5fe7bb4cb97cb57206dabf23449449915edd2"
+  },
+  "library/64/packs/blackwake/sheets/crescent/NW-charge.png": {
+    "bytes": 7274,
+    "sha256": "6304ea4c870ed92e57069c205bd4c261b7afb2f4a8a591022bd34a9f48d62617"
+  },
+  "library/64/packs/blackwake/sheets/crescent/NW-impact.png": {
+    "bytes": 5288,
+    "sha256": "72a66febc0cdff429d8b50eafe682fa1adf3543cfb7f38f8b7e82a1ea0043a56"
+  },
+  "library/64/packs/blackwake/sheets/crescent/NW-travel.png": {
+    "bytes": 22025,
+    "sha256": "249f89f2505c2ca1ad9d606fdd23c5c8ba81a089a242ecb496e5ffb5a790813b"
+  },
+  "library/64/packs/blackwake/sheets/crescent/S-charge.png": {
+    "bytes": 7353,
+    "sha256": "d4bb08c10fe8afb4eba7ef7c2e55c51fbb5e764ccef5940ffe127d3013449131"
+  },
+  "library/64/packs/blackwake/sheets/crescent/S-impact.png": {
+    "bytes": 5543,
+    "sha256": "91e2c8da68d37206a6ccce9556ebf4d552ff9b72401f904b173119f4b9d23e00"
+  },
+  "library/64/packs/blackwake/sheets/crescent/S-travel.png": {
+    "bytes": 22933,
+    "sha256": "40f8a6784f7859dadceb9df28954043e5e0a7ed387cb4b39da2e0ce8b284e2d0"
+  },
+  "library/64/packs/blackwake/sheets/crescent/SE-charge.png": {
+    "bytes": 7330,
+    "sha256": "cd7c77e0b4728839696eeb2845b8072d5bce44c3b78ab6f7dec945d43b069781"
+  },
+  "library/64/packs/blackwake/sheets/crescent/SE-impact.png": {
+    "bytes": 5251,
+    "sha256": "814d1763c1d36540882a7ecbee509042905ca8b34e19b30f8e0eef212061d61f"
+  },
+  "library/64/packs/blackwake/sheets/crescent/SE-travel.png": {
+    "bytes": 22175,
+    "sha256": "9a9d91f841f38ba65775abf31deff4c26512098667fbf1c8ec40a32952b62c42"
+  },
+  "library/64/packs/blackwake/sheets/crescent/SW-charge.png": {
+    "bytes": 7359,
+    "sha256": "16550bedf75e5a853ae58a268bd04a1acb6c0693cd8532d50ecde1c3da89bba4"
+  },
+  "library/64/packs/blackwake/sheets/crescent/SW-impact.png": {
+    "bytes": 5219,
+    "sha256": "3e619ceabd0938e0cc619f3323de1c87b8f8ce15648ce5b9d94b3e8ccce2d93c"
+  },
+  "library/64/packs/blackwake/sheets/crescent/SW-travel.png": {
+    "bytes": 21879,
+    "sha256": "127ca48be3d0f4ea61eeb105ac7717c923877572ae68c84b09e31ab5158385e0"
+  },
+  "library/64/packs/blackwake/sheets/crescent/W-charge.png": {
+    "bytes": 7948,
+    "sha256": "f961fbd2e0ad48c24bb84033341a806054657104e7afcf159e1822fe7e42da9c"
+  },
+  "library/64/packs/blackwake/sheets/crescent/W-impact.png": {
+    "bytes": 5282,
+    "sha256": "e53b3e8b2635df9d150a14ced8f1f1db06a28203802d8cf028270800229cbd99"
+  },
+  "library/64/packs/blackwake/sheets/crescent/W-travel.png": {
+    "bytes": 22129,
+    "sha256": "246a829cd4db64ded4f5ddde8c5447d308635987e760c75267d3edb0fb6c9621"
+  },
+  "library/64/packs/blackwake/sheets/lance/E-charge.png": {
+    "bytes": 4525,
+    "sha256": "1414c65e50c9608bf9f67a8c4fd90b098b0050cb4610c241ae8245a314cb1c00"
+  },
+  "library/64/packs/blackwake/sheets/lance/E-impact.png": {
+    "bytes": 4235,
+    "sha256": "bb2dd08a8ebafb50fcec3599a3487c437ba9d4767710cc9afd07ca4ee83404cf"
+  },
+  "library/64/packs/blackwake/sheets/lance/E-travel.png": {
+    "bytes": 12431,
+    "sha256": "ea053816aacf45c23861b9063dac511db0b14cb25256372ed332e17916e982f9"
+  },
+  "library/64/packs/blackwake/sheets/lance/N-charge.png": {
+    "bytes": 5085,
+    "sha256": "864de748dca7b8a0f29c5821d87165f845ccf02b6a44917ec8e51aa94cbd0c11"
+  },
+  "library/64/packs/blackwake/sheets/lance/N-impact.png": {
+    "bytes": 4345,
+    "sha256": "2c152cd7262980b0984b19b1f19ad0f8550aa09e085f68a8fee7c2a3eb4f041b"
+  },
+  "library/64/packs/blackwake/sheets/lance/N-travel.png": {
+    "bytes": 14081,
+    "sha256": "929d416aac72b02c42d881951a2671a0c58efef30bfc99ca9719daa7678c38e7"
+  },
+  "library/64/packs/blackwake/sheets/lance/NE-charge.png": {
+    "bytes": 4574,
+    "sha256": "bd3a4e7fa3037ed0afe8cfa0752bdd39a328b51cab26f927ac4f8a6c9c18c4b3"
+  },
+  "library/64/packs/blackwake/sheets/lance/NE-impact.png": {
+    "bytes": 4228,
+    "sha256": "3f41e3d4bc4cf8735e2b8d2302396902b24e8e7827946715ba0d5e123516718a"
+  },
+  "library/64/packs/blackwake/sheets/lance/NE-travel.png": {
+    "bytes": 12664,
+    "sha256": "de66a9034a82a024bc62f58497b7174241281c9feb5693aa95992646504b7182"
+  },
+  "library/64/packs/blackwake/sheets/lance/NW-charge.png": {
+    "bytes": 4744,
+    "sha256": "3b0c72a34f94e22782776f88ead3a36abc6237613abff682e93a0f693ef756ef"
+  },
+  "library/64/packs/blackwake/sheets/lance/NW-impact.png": {
+    "bytes": 4202,
+    "sha256": "8f5bdec80752bbb85d2ec4a3dccb9b15f9f4c1d16e6a86ccd2dba780c7d73580"
+  },
+  "library/64/packs/blackwake/sheets/lance/NW-travel.png": {
+    "bytes": 12841,
+    "sha256": "bbf32bbf4b52730362710e40e059818117d17bd593b4ebaa580328618d2d1c0f"
+  },
+  "library/64/packs/blackwake/sheets/lance/S-charge.png": {
+    "bytes": 4927,
+    "sha256": "bff859a721f2e53655d5b2aa790011e9b301fd759f7ab5e1f27cf22963594bf2"
+  },
+  "library/64/packs/blackwake/sheets/lance/S-impact.png": {
+    "bytes": 4316,
+    "sha256": "5ecb863f04d94c875d5586fa1c503cd5ac3a1ee41b921e2a2b29b1435903fbad"
+  },
+  "library/64/packs/blackwake/sheets/lance/S-travel.png": {
+    "bytes": 14353,
+    "sha256": "e5115aa08a698610bbf7d972c53f840ee23edcad867c000f179446a1ad476b5f"
+  },
+  "library/64/packs/blackwake/sheets/lance/SE-charge.png": {
+    "bytes": 4606,
+    "sha256": "143c8a4f318fdf1febc8d1115cfc8d8f768a60f92879431a4dbd9a8aad89d153"
+  },
+  "library/64/packs/blackwake/sheets/lance/SE-impact.png": {
+    "bytes": 4187,
+    "sha256": "f9969357090e64ef33f99f8119ac12b35c2456f0c25babebd5af10787b0c39b5"
+  },
+  "library/64/packs/blackwake/sheets/lance/SE-travel.png": {
+    "bytes": 12719,
+    "sha256": "fd120a83e6bd5444122b469d681780fd2a65e9c63252e3b4ecd133c073ddf066"
+  },
+  "library/64/packs/blackwake/sheets/lance/SW-charge.png": {
+    "bytes": 4494,
+    "sha256": "4813c275cb5327d3ec6c115fda961badbab5b98cf813088d210c50888e795257"
+  },
+  "library/64/packs/blackwake/sheets/lance/SW-impact.png": {
+    "bytes": 4189,
+    "sha256": "f7a28f5eb1931f7533bb447d5264fc00d2a4403a5e39bfa2f2eac5b134823b5a"
+  },
+  "library/64/packs/blackwake/sheets/lance/SW-travel.png": {
+    "bytes": 12536,
+    "sha256": "46280f2c5894815769646e051861cbc5242c1daf98d2f6bbe91d604e6ab4b7c0"
+  },
+  "library/64/packs/blackwake/sheets/lance/W-charge.png": {
+    "bytes": 4567,
+    "sha256": "ac31b67b334faeadb185cabe92d28a3f3cbc392fb6f8a2f84f6e8d6ddaaa42c2"
+  },
+  "library/64/packs/blackwake/sheets/lance/W-impact.png": {
+    "bytes": 4434,
+    "sha256": "7cf1d8b25214ab43bcbdef60264628d7fde18e7a47fab40b46acf7d54e85383c"
+  },
+  "library/64/packs/blackwake/sheets/lance/W-travel.png": {
+    "bytes": 12453,
+    "sha256": "5d4f6856887dc5b5f64afa45e96d2d65a480274f3ca9f35fa4e25e750396f801"
+  },
+  "library/64/packs/blackwake/sheets/wraith/E-charge.png": {
+    "bytes": 7971,
+    "sha256": "5d3b7445ef9dda0ea3b3704078ce437ac612a2e7c9a2e2dab9308a7820593422"
+  },
+  "library/64/packs/blackwake/sheets/wraith/E-impact.png": {
+    "bytes": 5339,
+    "sha256": "0982f3f00c72167cddceaf4351068110a0e10e3885b2df2f2822fb4e071a507a"
+  },
+  "library/64/packs/blackwake/sheets/wraith/E-travel.png": {
+    "bytes": 21356,
+    "sha256": "cf3b4c4532b4f78ad1ccf1cd3f51deab9957bc6a59d4b2d489d6734b5c030db3"
+  },
+  "library/64/packs/blackwake/sheets/wraith/N-charge.png": {
+    "bytes": 8329,
+    "sha256": "fe44ca42de3fb06bce09fafdbe2a4e90f1529dc17e2fb1d94c569e6e29af0e4b"
+  },
+  "library/64/packs/blackwake/sheets/wraith/N-impact.png": {
+    "bytes": 5800,
+    "sha256": "974517e246258aa8a610311741a1e234789de8cf32c0fd1a4fe6d7830cfa0289"
+  },
+  "library/64/packs/blackwake/sheets/wraith/N-travel.png": {
+    "bytes": 23169,
+    "sha256": "db4c6c4f6e8b18c565b8660a116087f009b97df43d4eb2e55b9c26e2ad3739b8"
+  },
+  "library/64/packs/blackwake/sheets/wraith/NE-charge.png": {
+    "bytes": 7931,
+    "sha256": "a757211bd54ebca68b428cc7c7de3a71bbb47707cc334b6e441e73ff19b2b0d2"
+  },
+  "library/64/packs/blackwake/sheets/wraith/NE-impact.png": {
+    "bytes": 5252,
+    "sha256": "9583ef2f1133e770c38fea33f610079024a2b88d5e5081937861b3f1ce8599e2"
+  },
+  "library/64/packs/blackwake/sheets/wraith/NE-travel.png": {
+    "bytes": 21628,
+    "sha256": "f7839c449be104c0a0ee3543287bee9c2b512a4be1a4aa1f6fe52cf7474a9ea5"
+  },
+  "library/64/packs/blackwake/sheets/wraith/NW-charge.png": {
+    "bytes": 8156,
+    "sha256": "1d6bf8d23ce5ea27b76db653445bf3af95f0ee0b1babf95ee6ba48b26efdac0d"
+  },
+  "library/64/packs/blackwake/sheets/wraith/NW-impact.png": {
+    "bytes": 5443,
+    "sha256": "50e21260b368f9b2f4e64f8b0b8b5e1023de8a88b5fbf2674e619c4eea3b1644"
+  },
+  "library/64/packs/blackwake/sheets/wraith/NW-travel.png": {
+    "bytes": 23149,
+    "sha256": "791f4ac8affcd53d06949378dc69eb3c73a7a9edbc8cc5c9cd71e0ffb26045ad"
+  },
+  "library/64/packs/blackwake/sheets/wraith/S-charge.png": {
+    "bytes": 8266,
+    "sha256": "6e76b70161a41d7193cf35948a12f936e34b4f420c9863ea649755b32d99684b"
+  },
+  "library/64/packs/blackwake/sheets/wraith/S-impact.png": {
+    "bytes": 5746,
+    "sha256": "1a7aedd043e7032880f241fa6c1e45360fab6f5bf17627bd5c6376f2d3cf0fc8"
+  },
+  "library/64/packs/blackwake/sheets/wraith/S-travel.png": {
+    "bytes": 22800,
+    "sha256": "125a2dd81601c2ae876f0f42929797d0951117d88fca21cf6ad39d0c077afa3a"
+  },
+  "library/64/packs/blackwake/sheets/wraith/SE-charge.png": {
+    "bytes": 8116,
+    "sha256": "0fc62258c3e70d6f911a691f18167ca26832ca92e3882f704835b67f4fb485f7"
+  },
+  "library/64/packs/blackwake/sheets/wraith/SE-impact.png": {
+    "bytes": 5416,
+    "sha256": "5851abffba222d81ed0c66898496dcc43f809a8cdde9e687e2f1c1dd98669e32"
+  },
+  "library/64/packs/blackwake/sheets/wraith/SE-travel.png": {
+    "bytes": 22916,
+    "sha256": "be7f530ea4c680753be5b52bb6e6dfa6d21b917b3406ad727af045aec6fded9b"
+  },
+  "library/64/packs/blackwake/sheets/wraith/SW-charge.png": {
+    "bytes": 8043,
+    "sha256": "48367721367f87fc058a8bcb3e7bc63756c080d5077e8cf2bd26cebf8af5a7d6"
+  },
+  "library/64/packs/blackwake/sheets/wraith/SW-impact.png": {
+    "bytes": 5445,
+    "sha256": "bfe16bc947cb15a5c9a6091cfd0817c7e57c35cc56e18020416b28966691a35a"
+  },
+  "library/64/packs/blackwake/sheets/wraith/SW-travel.png": {
+    "bytes": 21909,
+    "sha256": "7a8b36b5f062c9b4ee1f3cd657b1c4df8c58335df5e8594b0f21886359d4ba4f"
+  },
+  "library/64/packs/blackwake/sheets/wraith/W-charge.png": {
+    "bytes": 7893,
+    "sha256": "b00f6c2fe8fdfd927e42953fe763b0d30d7587061eb53b3cb1c76ac2c7308bd0"
+  },
+  "library/64/packs/blackwake/sheets/wraith/W-impact.png": {
+    "bytes": 5333,
+    "sha256": "c44e004defedaa6252e2ce0a2501caa8bb0e541f7599c9bcf0a303e6724eab50"
+  },
+  "library/64/packs/blackwake/sheets/wraith/W-travel.png": {
+    "bytes": 20178,
+    "sha256": "c6a0778b3c326248fd660689b321a64734dd8c66518766c4ec5dd043fb4dbb01"
+  },
+  "library/64/packs/cinderwake/LICENSE.txt": {
+    "bytes": 1146,
+    "sha256": "ba5a1b646d56878015cc3cda053b93686646bea22df82cf561ad293597fd79c1"
+  },
+  "library/64/packs/cinderwake/sheets/fire/E-charge.png": {
+    "bytes": 3645,
+    "sha256": "63cf67b6ccdfe962d479fda13bc822583855a44991d3eb832c931804d87cbd45"
+  },
+  "library/64/packs/cinderwake/sheets/fire/E-impact.png": {
+    "bytes": 4942,
+    "sha256": "49657be03a66bdda910cbfcdd55fd17f9871f9f4c56c40b0e670b31399d70469"
+  },
+  "library/64/packs/cinderwake/sheets/fire/E-travel.png": {
+    "bytes": 13289,
+    "sha256": "65e34126f0da6e3b05f676a84e8c84511cd9727174d3c97d4ba75946c1f8f0df"
+  },
+  "library/64/packs/cinderwake/sheets/fire/N-charge.png": {
+    "bytes": 3854,
+    "sha256": "9a386a13ded4785aec3317da19ea050a3de2051d92fda5c3f01e9a2b529e7dfe"
+  },
+  "library/64/packs/cinderwake/sheets/fire/N-impact.png": {
+    "bytes": 4433,
+    "sha256": "ad35f0cd0d82162a93fb0782bfc298990ab0de47d026a211e92a5241df8177a5"
+  },
+  "library/64/packs/cinderwake/sheets/fire/N-travel.png": {
+    "bytes": 17118,
+    "sha256": "512c19ed729b96505fc5adee8424482282c44ca32e7684d7a2829faa83ca5851"
+  },
+  "library/64/packs/cinderwake/sheets/fire/NE-charge.png": {
+    "bytes": 3696,
+    "sha256": "c397a768625dac656031af5d6de9d0748222f6c17b33284139a8b81cd3a78a44"
+  },
+  "library/64/packs/cinderwake/sheets/fire/NE-impact.png": {
+    "bytes": 5748,
+    "sha256": "6b0593464eaf8ff99146f5afaf85d5e6dbe79ca09ef6badcd639eb7e776805b7"
+  },
+  "library/64/packs/cinderwake/sheets/fire/NE-travel.png": {
+    "bytes": 14193,
+    "sha256": "584bdde28a485b9194cc94804a253eca0755ee2239b93c310365f9a67091da36"
+  },
+  "library/64/packs/cinderwake/sheets/fire/NW-charge.png": {
+    "bytes": 3826,
+    "sha256": "8c5d8b2436d5df47b4fdf465c47fa2cdc3ff4837bdf4c37c3ae3c7f714b71032"
+  },
+  "library/64/packs/cinderwake/sheets/fire/NW-impact.png": {
+    "bytes": 6080,
+    "sha256": "6d1218ab7dcda98235f6b32673193ceb9dd6138598672c602abd224ac3d181c1"
+  },
+  "library/64/packs/cinderwake/sheets/fire/NW-travel.png": {
+    "bytes": 16398,
+    "sha256": "399f9e852a59c124baf4fd39734737dd80c4e459f142c55d9c83aac93a5fc448"
+  },
+  "library/64/packs/cinderwake/sheets/fire/S-charge.png": {
+    "bytes": 3845,
+    "sha256": "14a4a5235719778b8cf92544a1620b3a1769b69b2c7be848ca7b803650a0ffef"
+  },
+  "library/64/packs/cinderwake/sheets/fire/S-impact.png": {
+    "bytes": 5266,
+    "sha256": "7fa4078e44ffb484c0e8dab2a85e7f834e543d7ba8ef85327baee17805526d9d"
+  },
+  "library/64/packs/cinderwake/sheets/fire/S-travel.png": {
+    "bytes": 16715,
+    "sha256": "1964ee59aaa06e73ea73b4286ec51a47cf1689cdd6be4b15797b73a2b511d707"
+  },
+  "library/64/packs/cinderwake/sheets/fire/SE-charge.png": {
+    "bytes": 3813,
+    "sha256": "9887e4f63924fa9eddc16b8bafe9c5faf847cccd60ab1b7a73b2de5dee2f8f4d"
+  },
+  "library/64/packs/cinderwake/sheets/fire/SE-impact.png": {
+    "bytes": 5739,
+    "sha256": "e6d030cffdf6f371bbd57996d695099e78d63c6e7c75f0b5248ed5c0903e62bc"
+  },
+  "library/64/packs/cinderwake/sheets/fire/SE-travel.png": {
+    "bytes": 16316,
+    "sha256": "1366193e510035131145871320ff8223aceca21b30ce17442abd1bec242222ee"
+  },
+  "library/64/packs/cinderwake/sheets/fire/SW-charge.png": {
+    "bytes": 3881,
+    "sha256": "5ca846c2c81cd50ee28f900999444e02090985286fd06c7151b1519f2a4d5db4"
+  },
+  "library/64/packs/cinderwake/sheets/fire/SW-impact.png": {
+    "bytes": 5587,
+    "sha256": "c8156ef6d08d95e86c5b5cb745bdd36c68b042c1e2dae0acf28ba70f20e23d2f"
+  },
+  "library/64/packs/cinderwake/sheets/fire/SW-travel.png": {
+    "bytes": 14262,
+    "sha256": "62e872d6255e47a9383c484562fd2010f73a6c87177923a28ec3b2b306cb87c8"
+  },
+  "library/64/packs/cinderwake/sheets/fire/W-charge.png": {
+    "bytes": 3729,
+    "sha256": "631c907d68d8a641bc9380ced2a0a585e723a66de2037c3449255b7ac96179c6"
+  },
+  "library/64/packs/cinderwake/sheets/fire/W-impact.png": {
+    "bytes": 5176,
+    "sha256": "d1fbe290da090582c74916757fa34aa03b819f39d35eba8e49fc291672c07b6e"
+  },
+  "library/64/packs/cinderwake/sheets/fire/W-travel.png": {
+    "bytes": 13617,
+    "sha256": "a72b32ce1ea138161b01d35cd280c44788c6473fb1712f57009451edafb76c59"
+  },
+  "library/64/packs/twilight-starlace/LICENSE.txt": {
+    "bytes": 1155,
+    "sha256": "c6038280fd32fe684bc23c5a578676778292fc485add870232f88a34822b6875"
+  },
+  "library/64/packs/twilight-starlace/sheets/gate/Upright-closing.png": {
+    "bytes": 4194,
+    "sha256": "bed1d4d0999db87bae48c82e3c9f06747a3750c0b05d47e2220c46eacb32f840"
+  },
+  "library/64/packs/twilight-starlace/sheets/gate/Upright-opening.png": {
+    "bytes": 5510,
+    "sha256": "730f854e03bd975f57b67f60d2688e270304e417e446918af1c982131c43465c"
+  },
+  "library/64/packs/twilight-starlace/sheets/gate/Upright-sustain.png": {
+    "bytes": 33902,
+    "sha256": "4f4b2c86c554ec85d220e00c73289378cdfefe26a4bb59ecb9240349e83a0839"
+  },
+  "library/64/packs/twilight-starlace/sheets/rain/Upright-burst.png": {
+    "bytes": 4205,
+    "sha256": "ff92e4fd9a50343b626966d3be8949e1310abd7f9e8b8be13fba18c15deadc23"
+  },
+  "library/64/packs/twilight-starlace/sheets/rain/Upright-closing.png": {
+    "bytes": 617,
+    "sha256": "e05ec98c5d77852e7ba5c973297479e594191664c80d37ba30995d5e152384aa"
+  },
+  "library/64/packs/twilight-starlace/sheets/rain/Upright-opening.png": {
+    "bytes": 998,
+    "sha256": "b23ae62dffc9fcd9a1b2ce743f76a1e54b9e17cd637695ce59d403f7a8662451"
+  },
+  "library/64/packs/twilight-starlace/sheets/ward/Upright-closing.png": {
+    "bytes": 3213,
+    "sha256": "0044e2d87f335e7dd5b843ba38219bacddb3e572ec89ba74884ed26be87468f4"
+  },
+  "library/64/packs/twilight-starlace/sheets/ward/Upright-opening.png": {
+    "bytes": 5169,
+    "sha256": "9fcd3d55d3028ba9e757dfd73f2411e63b95ac170d10965ee54e36121fd1b500"
+  },
+  "library/64/packs/twilight-starlace/sheets/ward/Upright-sustain.png": {
+    "bytes": 26661,
+    "sha256": "1b3e2876fd9e61d964c65eecbafefe3e31d6e2942085f354bd2e778011098ba0"
+  },
+  "library/64/packs/umbral-rites/LICENSE.txt": {
+    "bytes": 1154,
+    "sha256": "4b11b7b779aff51667e7a8775874154fc47decd90dcb6031b650349ea98c3997"
+  },
+  "library/64/packs/umbral-rites/sheets/bloom/Upright-burst.png": {
+    "bytes": 12705,
+    "sha256": "62e16c6261b180e06ac81e88eefe319cdb46957dc7cfdb245437e445e58d1f7f"
+  },
+  "library/64/packs/umbral-rites/sheets/bloom/Upright-closing.png": {
+    "bytes": 2302,
+    "sha256": "2487683676432c46272bb85593c15ad643a204cd639af0f03b4ead7d262e2f4b"
+  },
+  "library/64/packs/umbral-rites/sheets/bloom/Upright-opening.png": {
+    "bytes": 2761,
+    "sha256": "182fb60ac015b95b2255f3104859fd948a24b9a1b0013f535ea2532c1faf6dca"
+  },
+  "library/thumbs/128-128px-library-glacial-helix.png": {
+    "bytes": 5003,
+    "sha256": "9dd5e259ba1e029d680d1c284b254636fdfa7798bc7b9ebbd17e1bc69d93c085"
+  },
+  "library/thumbs/128-128px-library-gravitic-well.png": {
+    "bytes": 5055,
+    "sha256": "c77f6c685b435ca9ae130d3d3480d42bd8d84192de9d0b42be80ea86efa74701"
+  },
+  "library/thumbs/128-128px-library-prism-aegis.png": {
+    "bytes": 5289,
+    "sha256": "880c324091be151767f57a7c089f82021aca58266c42b9578eff12aa51e22754"
+  },
+  "library/thumbs/128-128px-library-ravenwake.png": {
+    "bytes": 4941,
+    "sha256": "667ee58ed73bd27b50dbf4b251509f28e4c7b92ccb153b6fa87a1ba0bd0cd669"
+  },
+  "library/thumbs/128-128px-library-runerang.png": {
+    "bytes": 4582,
+    "sha256": "7b5a62c48627e83097f9092e6a5e04e7db007a9d2b71489f1a34bffdeb2ce3b8"
+  },
+  "library/thumbs/128-128px-library-tidefang.png": {
+    "bytes": 5768,
+    "sha256": "ac870d02addf38db270765c3c6f9358edc1029823ea65af9bf78041906d79051"
+  },
+  "library/thumbs/16-16px-library-mooncall.png": {
+    "bytes": 244,
+    "sha256": "976e96ec9dbc84990d9c3d924464ccacab975b6b4d54adfd09f9e4cbbfe264c9"
+  },
+  "library/thumbs/16-16px-library-rime-nova.png": {
+    "bytes": 220,
+    "sha256": "3524164f1bfd0cf0d4dad8899c91111a7c15938ba7372da3ce5ab00af7621a99"
+  },
+  "library/thumbs/16-16px-library-sunspike.png": {
+    "bytes": 191,
+    "sha256": "816a17af63010558f853c1915fef07c53825e353163a7595c3297dfb690e550c"
+  },
+  "library/thumbs/32-prismwake-orbit-cutter.png": {
+    "bytes": 749,
+    "sha256": "b49d0b98b91b074a908c8c789d8ff0fff12840b4f2e831edc8c3f09adfbcc307"
+  },
+  "library/thumbs/32-prismwake-prism-needle.png": {
+    "bytes": 392,
+    "sha256": "94c7c9e033ad1a4d9a1b3bbe7eed1af8bb2727b8571aadb312afce022c861807"
+  },
+  "library/thumbs/32-prismwake-runespark.png": {
+    "bytes": 718,
+    "sha256": "55ce3b59677fb78713d43a3bc3df35cf06c8a9ed0717f4840fc76d9c356faf41"
+  },
+  "library/thumbs/64-blackwake-crescent.png": {
+    "bytes": 2351,
+    "sha256": "8fe85628ccdb69cd05ed01c0460f5cdc211492d3f1c235e88679917a3cdd53a5"
+  },
+  "library/thumbs/64-blackwake-lance.png": {
+    "bytes": 1998,
+    "sha256": "b3b2f9630601e578489adaa70e7473b933221cab51a4322d080810d734ea1be8"
+  },
+  "library/thumbs/64-blackwake-wraith.png": {
+    "bytes": 2208,
+    "sha256": "af45cbbe9037f008aad0fd843ff797e5c03ff5222a42e6f3280f0c06b4752afb"
+  },
+  "library/thumbs/64-cinderwake-fire.png": {
+    "bytes": 2271,
+    "sha256": "aba2143a7c10185ce4539a9117adb6535c6e006e2982b11b996fbb71bfb5048e"
+  },
+  "library/thumbs/64-twilight-starlace-gate.png": {
+    "bytes": 3215,
+    "sha256": "ad272302941a4528bf3354b9889cb250fb8b2ef9850ed5c2bc81f555b806d607"
+  },
+  "library/thumbs/64-twilight-starlace-rain.png": {
+    "bytes": 944,
+    "sha256": "e465bd5a8f865d3cc5f8fa19e351deca6313fa6de40bb065edf4d5988f18a456"
+  },
+  "library/thumbs/64-twilight-starlace-ward.png": {
+    "bytes": 2541,
+    "sha256": "ebfad7d1b26b7d91b1058b88fbe5b70b5b8e3a0afecd464639d3abb4b0b89648"
+  },
+  "library/thumbs/64-umbral-rites-bloom.png": {
+    "bytes": 2445,
+    "sha256": "359d9dde811b5b110aadb0c9ddd56885a01fca17d06de9035ea7303a2fa2dd69"
+  }
+}

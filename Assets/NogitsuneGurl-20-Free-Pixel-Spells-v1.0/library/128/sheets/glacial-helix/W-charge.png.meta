@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: c71ba3e16f0fcb24baf800973a140458
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3934354982165468798
+    second: W-charge_0
+  - first:
+      213: 47278385879378865
+    second: W-charge_1
+  - first:
+      213: -1290498308949224319
+    second: W-charge_2
+  - first:
+      213: 7864263202666445533
+    second: W-charge_3
+  - first:
+      213: -4144980363436251565
+    second: W-charge_4
+  - first:
+      213: 3766033562700635245
+    second: W-charge_5
+  - first:
+      213: -5051807532598328241
+    second: W-charge_6
+  - first:
+      213: -7672393730350195931
+    second: W-charge_7
+  - first:
+      213: -6427639056535512054
+    second: W-charge_8
+  - first:
+      213: -5026537615737969727
+    second: W-charge_9
+  - first:
+      213: -608921875601523281
+    second: W-charge_10
+  - first:
+      213: 4589448447328767342
+    second: W-charge_11
+  - first:
+      213: 8488034007199130637
+    second: W-charge_12
+  - first:
+      213: 5946587469573240409
+    second: W-charge_13
+  - first:
+      213: -8867875856988921546
+    second: W-charge_14
+  - first:
+      213: -454433673438861218
+    second: W-charge_15
+  - first:
+      213: 5499633265855625158
+    second: W-charge_16
+  - first:
+      213: 5138873791247628424
+    second: W-charge_17
+  - first:
+      213: 3142575859362217742
+    second: W-charge_18
+  - first:
+      213: 1537891754297691327
+    second: W-charge_19
+  - first:
+      213: 3175735806380687401
+    second: W-charge_20
+  - first:
+      213: 4905276072779676834
+    second: W-charge_21
+  - first:
+      213: 8782540607271141390
+    second: W-charge_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: W-charge_0
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 61
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76d24cd203a99630800000000000000
+      internalID: 3934354982165468798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_1
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 80
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbe4e30177f7a000800000000000000
+      internalID: 47278385879378865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_2
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 41
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184d6d710aa371ee0800000000000000
+      internalID: -1290498308949224319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_3
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 70
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddafb1757b9732d60800000000000000
+      internalID: 7864263202666445533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_4
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 35
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356a96c02521a76c0800000000000000
+      internalID: -4144980363436251565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_5
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 37
+        width: 77
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c58fc6293a34430800000000000000
+      internalID: 3766033562700635245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_6
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 76
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4485d190df54e9b0800000000000000
+      internalID: -5051807532598328241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_7
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 37
+        width: 78
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bda856d8e268590800000000000000
+      internalID: -7672393730350195931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_8
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 78
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c16ca45507cc6a0800000000000000
+      internalID: -6427639056535512054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_9
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3acc39ba62e3ab0800000000000000
+      internalID: -5026537615737969727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_10
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 70
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad7ec4c7ccac87f0800000000000000
+      internalID: -608921875601523281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_11
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 68
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dcff10c0ff0bf30800000000000000
+      internalID: 4589448447328767342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_12
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 66
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d042a8045fd8bc570800000000000000
+      internalID: 8488034007199130637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_13
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 53
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956b3b51cc5868250800000000000000
+      internalID: 5946587469573240409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_14
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 59
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631a9ef54e9fee480800000000000000
+      internalID: -8867875856988921546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_15
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 57
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5863b05bf681b9f0800000000000000
+      internalID: -454433673438861218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_16
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 58
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7fe36215f925c40800000000000000
+      internalID: 5499633265855625158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_17
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 48
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88831e87c72f05740800000000000000
+      internalID: 5138873791247628424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_18
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fb001181cac9b20800000000000000
+      internalID: 3142575859362217742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_19
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 38
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc8ae50760b75510800000000000000
+      internalID: 1537891754297691327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_20
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 44
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9204fcfd3ea721c20800000000000000
+      internalID: 3175735806380687401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_21
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 48
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac7143599a031440800000000000000
+      internalID: 4905276072779676834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: W-charge_22
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 50
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0007d1862ad1e970800000000000000
+      internalID: 8782540607271141390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      W-charge_0: 3934354982165468798
+      W-charge_1: 47278385879378865
+      W-charge_10: -608921875601523281
+      W-charge_11: 4589448447328767342
+      W-charge_12: 8488034007199130637
+      W-charge_13: 5946587469573240409
+      W-charge_14: -8867875856988921546
+      W-charge_15: -454433673438861218
+      W-charge_16: 5499633265855625158
+      W-charge_17: 5138873791247628424
+      W-charge_18: 3142575859362217742
+      W-charge_19: 1537891754297691327
+      W-charge_2: -1290498308949224319
+      W-charge_20: 3175735806380687401
+      W-charge_21: 4905276072779676834
+      W-charge_22: 8782540607271141390
+      W-charge_3: 7864263202666445533
+      W-charge_4: -4144980363436251565
+      W-charge_5: 3766033562700635245
+      W-charge_6: -5051807532598328241
+      W-charge_7: -7672393730350195931
+      W-charge_8: -6427639056535512054
+      W-charge_9: -5026537615737969727
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
