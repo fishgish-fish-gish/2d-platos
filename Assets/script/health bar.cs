@@ -10,9 +10,12 @@ public class healthbar : MonoBehaviour
 
     public float totalHearts = 10;
 
-    void Update()
+    private void Start()
     {
         totalHP.fillAmount = hp.maxHP / totalHearts;
+    }
+    void Update()
+    {
         currentHP.fillAmount = hp.currentHP / totalHearts;
     }
 }
